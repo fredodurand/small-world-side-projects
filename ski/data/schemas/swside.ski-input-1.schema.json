@@ -1,0 +1,484 @@
+{
+ "$defs": {
+  "basis": {
+   "enum": [
+    "observed",
+    "mapped",
+    "inferred",
+    "prior"
+   ]
+  },
+  "crosswalk": {
+   "additionalProperties": false,
+   "description": "An explicit link between two namespaces. `a` is a map record; `b` is a registry row or the OpenStreetMap object the record was built from (which is in the page only when the backbone is `osm`).",
+   "properties": {
+    "a": {
+     "$ref": "#/$defs/identity"
+    },
+    "b": {
+     "$ref": "#/$defs/identity"
+    },
+    "basis": {
+     "$ref": "#/$defs/basis"
+    },
+    "evidence": {
+     "additionalProperties": {
+      "type": "string"
+     },
+     "description": "For an inferred link: the numbers the rule tested, as strings.",
+     "type": "object"
+    },
+    "rule": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "a",
+    "b",
+    "basis",
+    "rule"
+   ],
+   "type": "object"
+  },
+  "id": {
+   "description": "Integer for OpenStreetMap objects; string elsewhere. A vertex without an identity of its own in its source is `<owner id>#<ordinal>`.",
+   "type": [
+    "integer",
+    "string"
+   ]
+  },
+  "identity": {
+   "description": "Owner identity [namespace, kind, id].",
+   "maxItems": 3,
+   "minItems": 3,
+   "prefixItems": [
+    {
+     "pattern": "^[a-z][a-z0-9_]*$",
+     "type": "string"
+    },
+    {
+     "enum": [
+      "node",
+      "way",
+      "relation",
+      "row"
+     ]
+    },
+    {
+     "$ref": "#/$defs/id"
+    }
+   ],
+   "type": "array"
+  },
+  "latE7": {
+   "maximum": 900000000,
+   "minimum": -900000000,
+   "type": "integer"
+  },
+  "lonE7": {
+   "maximum": 1800000000,
+   "minimum": -1800000000,
+   "type": "integer"
+  },
+  "node": {
+   "additionalProperties": false,
+   "properties": {
+    "basis": {
+     "$ref": "#/$defs/basis"
+    },
+    "id": {
+     "$ref": "#/$defs/id"
+    },
+    "latE7": {
+     "$ref": "#/$defs/latE7"
+    },
+    "lonE7": {
+     "$ref": "#/$defs/lonE7"
+    },
+    "ns": {
+     "$ref": "#/$defs/ns"
+    },
+    "tags": {
+     "$ref": "#/$defs/tags"
+    },
+    "type": {
+     "$ref": "#/$defs/type"
+    },
+    "version": {
+     "minimum": 1,
+     "type": "integer"
+    }
+   },
+   "required": [
+    "ns",
+    "id",
+    "lonE7",
+    "latE7",
+    "basis",
+    "tags"
+   ],
+   "type": "object"
+  },
+  "ns": {
+   "description": "Namespace: `osm`, `openskidata`, `cairn`, `bdtopo`; later `lidar`.",
+   "pattern": "^[a-z][a-z0-9_]*$",
+   "type": "string"
+  },
+  "relation": {
+   "additionalProperties": false,
+   "properties": {
+    "basis": {
+     "$ref": "#/$defs/basis"
+    },
+    "id": {
+     "$ref": "#/$defs/id"
+    },
+    "members": {
+     "description": "Members by identity, not by index: a member may lie outside the page. Roles `outer` and `inner` are ring ways and are always in the page; a ski area's `lift` and `run` members are in the page only when they touch the window.",
+     "items": {
+      "additionalProperties": false,
+      "properties": {
+       "ref": {
+        "$ref": "#/$defs/identity"
+       },
+       "role": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "ref",
+       "role"
+      ],
+      "type": "object"
+     },
+     "type": "array"
+    },
+    "ns": {
+     "$ref": "#/$defs/ns"
+    },
+    "tags": {
+     "$ref": "#/$defs/tags"
+    },
+    "type": {
+     "$ref": "#/$defs/type"
+    },
+    "version": {
+     "minimum": 1,
+     "type": "integer"
+    }
+   },
+   "required": [
+    "ns",
+    "id",
+    "members",
+    "basis",
+    "tags"
+   ],
+   "type": "object"
+  },
+  "row": {
+   "additionalProperties": false,
+   "description": "A registry row. It has no geometry: it is in the page because a crosswalk links it to a record of the page.",
+   "properties": {
+    "basis": {
+     "$ref": "#/$defs/basis"
+    },
+    "fields": {
+     "additionalProperties": {
+      "type": "string"
+     },
+     "description": "The registry's fields as strings (ski/data/cairn.py:COLUMNS).",
+     "type": "object"
+    },
+    "id": {
+     "type": "string"
+    },
+    "lift_class": {
+     "additionalProperties": false,
+     "description": "The lift class of ski/DESIGN.md section 3 that the category code maps to, or null.",
+     "properties": {
+      "basis": {
+       "$ref": "#/$defs/basis"
+      },
+      "group": {
+       "type": "string"
+      },
+      "note": {
+       "type": "string"
+      },
+      "rule": {
+       "type": "string"
+      },
+      "value": {
+       "enum": [
+        null,
+        "chair_fixed",
+        "chair_detachable",
+        "gondola",
+        "chair_gondola_mix",
+        "tram_reversible",
+        "multi_rope_gondola",
+        "funicular",
+        "t_bar",
+        "platter",
+        "platter_detachable",
+        "j_bar",
+        "rope_tow",
+        "carpet"
+       ]
+      }
+     },
+     "required": [
+      "value",
+      "basis",
+      "rule"
+     ],
+     "type": "object"
+    },
+    "ns": {
+     "$ref": "#/$defs/ns"
+    }
+   },
+   "required": [
+    "ns",
+    "id",
+    "basis",
+    "fields"
+   ],
+   "type": "object"
+  },
+  "tags": {
+   "additionalProperties": {
+    "type": "string"
+   },
+   "description": "OpenStreetMap's tag vocabulary whatever the source; attributes with no exact tag stay under `<namespace>:`. Sorted by key. Values are strings, never parsed here.",
+   "type": "object"
+  },
+  "type": {
+   "description": "Typed role, derived from the tags by ski/data/model.py:record_type. Absent for plain vertices and ring ways.",
+   "enum": [
+    "lift",
+    "tower",
+    "station",
+    "piste",
+    "snow_gun",
+    "resort_area"
+   ]
+  },
+  "way": {
+   "additionalProperties": false,
+   "properties": {
+    "basis": {
+     "$ref": "#/$defs/basis"
+    },
+    "id": {
+     "$ref": "#/$defs/id"
+    },
+    "ns": {
+     "$ref": "#/$defs/ns"
+    },
+    "refs": {
+     "description": "Indices into this page's `nodes`, in the way's order. A way that crosses the window carries all of its nodes. A closed way repeats its first index.",
+     "items": {
+      "minimum": 0,
+      "type": "integer"
+     },
+     "minItems": 1,
+     "type": "array"
+    },
+    "tags": {
+     "$ref": "#/$defs/tags"
+    },
+    "type": {
+     "$ref": "#/$defs/type"
+    },
+    "version": {
+     "minimum": 1,
+     "type": "integer"
+    }
+   },
+   "required": [
+    "ns",
+    "id",
+    "refs",
+    "basis",
+    "tags"
+   ],
+   "type": "object"
+  }
+ },
+ "$id": "swside.ski-input/1",
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "additionalProperties": false,
+ "description": "The records of the ski index that touch a window, shaped like the map source (ski/DESIGN.md section 2). Canonical JSON: keys sorted, no floating-point number anywhere. Coordinates are integers in 1e-7 degree; every decimal quantity is a string. Arrays are sorted by (ns, id), integer ids before string ids; crosswalks by (a, b, rule). Checks that a schema cannot state (refs in range, sorting, crosswalk ends) are in ski/data/index.py:check_page.",
+ "properties": {
+  "complete": {
+   "additionalProperties": {
+    "type": "boolean"
+   },
+   "description": "Per layer: true when the page holds everything the sources have for the window. False or absent means unknown coverage: produce what is possible and report the result as partial. `towers` and `snow_guns` are false whenever the backbone is `openskidata`, because that source does not carry them at all. `terrain` is always false: this lane ships no terrain.",
+   "properties": {
+    "areas": {
+     "type": "boolean"
+    },
+    "lifts": {
+     "type": "boolean"
+    },
+    "pistes": {
+     "type": "boolean"
+    },
+    "snow_guns": {
+     "type": "boolean"
+    },
+    "stations": {
+     "type": "boolean"
+    },
+    "terrain": {
+     "type": "boolean"
+    },
+    "towers": {
+     "type": "boolean"
+    }
+   },
+   "type": "object"
+  },
+  "crosswalks": {
+   "items": {
+    "$ref": "#/$defs/crosswalk"
+   },
+   "type": "array"
+  },
+  "nodes": {
+   "items": {
+    "$ref": "#/$defs/node"
+   },
+   "type": "array"
+  },
+  "registry": {
+   "items": {
+    "$ref": "#/$defs/row"
+   },
+   "type": "array"
+  },
+  "relations": {
+   "items": {
+    "$ref": "#/$defs/relation"
+   },
+   "type": "array"
+  },
+  "schema": {
+   "const": "swside.ski-input/1"
+  },
+  "source": {
+   "additionalProperties": false,
+   "properties": {
+    "attribution": {
+     "description": "Attribution lines of every source in the index. Keep them with any copy.",
+     "items": {
+      "type": "string"
+     },
+     "minItems": 1,
+     "type": "array"
+    },
+    "backbone": {
+     "description": "Which source the lift, station and piste records come from. `osm`: OpenStreetMap extracts, with pylons, snow guns, node identities and versions. `openskidata`: OpenSkiData's files, which have none of those.",
+     "enum": [
+      "osm",
+      "openskidata"
+     ]
+    },
+    "country": {
+     "enum": [
+      "fr",
+      "us"
+     ]
+    },
+    "cut": {
+     "description": "Present when the page was trimmed to a size budget (the committed fixtures): which ski area, which layers, what was left out.",
+     "type": "object"
+    },
+    "generator": {
+     "description": "Name and version of the code that cut the page; with `inputs` it is the page's revision.",
+     "type": "string"
+    },
+    "inputs": {
+     "items": {
+      "additionalProperties": false,
+      "properties": {
+       "date": {
+        "type": "string"
+       },
+       "key": {
+        "type": "string"
+       },
+       "sha256": {
+        "pattern": "^[0-9a-f]{64}$",
+        "type": "string"
+       }
+      },
+      "required": [
+       "key",
+       "date",
+       "sha256"
+      ],
+      "type": "object"
+     },
+     "type": "array"
+    },
+    "snapshot": {
+     "description": "Date of the newest input, UTC.",
+     "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+     "type": "string"
+    }
+   },
+   "required": [
+    "snapshot",
+    "attribution"
+   ],
+   "type": "object"
+  },
+  "ways": {
+   "items": {
+    "$ref": "#/$defs/way"
+   },
+   "type": "array"
+  },
+  "window": {
+   "additionalProperties": false,
+   "properties": {
+    "eastE7": {
+     "$ref": "#/$defs/lonE7"
+    },
+    "northE7": {
+     "$ref": "#/$defs/latE7"
+    },
+    "southE7": {
+     "$ref": "#/$defs/latE7"
+    },
+    "westE7": {
+     "$ref": "#/$defs/lonE7"
+    }
+   },
+   "required": [
+    "westE7",
+    "southE7",
+    "eastE7",
+    "northE7"
+   ],
+   "type": "object"
+  }
+ },
+ "required": [
+  "schema",
+  "source",
+  "window",
+  "complete",
+  "nodes",
+  "ways",
+  "relations",
+  "registry",
+  "crosswalks"
+ ],
+ "title": "Ski input page",
+ "type": "object"
+}

@@ -1,0 +1,498 @@
+{
+ "$id": "swside.ski-report/1",
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "additionalProperties": false,
+ "properties": {
+  "countries": {
+   "additionalProperties": {
+    "properties": {
+     "backbone": {
+      "enum": [
+       "osm",
+       "openskidata"
+      ]
+     },
+     "lifts": {
+      "properties": {
+       "all_classes": {
+        "properties": {
+         "capacity": {
+          "properties": {
+           "inferred": {
+            "type": "integer"
+           },
+           "mapped": {
+            "type": "integer"
+           },
+           "share": {
+            "type": "string"
+           }
+          },
+          "required": [
+           "mapped",
+           "inferred",
+           "share"
+          ],
+          "type": "object"
+         },
+         "class": {
+          "properties": {
+           "inferred": {
+            "type": "integer"
+           },
+           "mapped": {
+            "type": "integer"
+           },
+           "share": {
+            "type": "string"
+           }
+          },
+          "required": [
+           "mapped",
+           "inferred",
+           "share"
+          ],
+          "type": "object"
+         },
+         "duration": {
+          "properties": {
+           "inferred": {
+            "type": "integer"
+           },
+           "mapped": {
+            "type": "integer"
+           },
+           "share": {
+            "type": "string"
+           }
+          },
+          "required": [
+           "mapped",
+           "inferred",
+           "share"
+          ],
+          "type": "object"
+         },
+         "grip": {
+          "properties": {
+           "inferred": {
+            "type": "integer"
+           },
+           "mapped": {
+            "type": "integer"
+           },
+           "share": {
+            "type": "string"
+           }
+          },
+          "required": [
+           "mapped",
+           "inferred",
+           "share"
+          ],
+          "type": "object"
+         },
+         "in_a_ski_area": {
+          "type": "integer"
+         },
+         "length_km": {
+          "type": "string"
+         },
+         "lifts": {
+          "type": "integer"
+         },
+         "maker": {
+          "properties": {
+           "inferred": {
+            "type": "integer"
+           },
+           "mapped": {
+            "type": "integer"
+           },
+           "share": {
+            "type": "string"
+           }
+          },
+          "required": [
+           "mapped",
+           "inferred",
+           "share"
+          ],
+          "type": "object"
+         },
+         "occupancy": {
+          "properties": {
+           "inferred": {
+            "type": "integer"
+           },
+           "mapped": {
+            "type": "integer"
+           },
+           "share": {
+            "type": "string"
+           }
+          },
+          "required": [
+           "mapped",
+           "inferred",
+           "share"
+          ],
+          "type": "object"
+         },
+         "speed": {
+          "properties": {
+           "inferred": {
+            "type": "integer"
+           },
+           "mapped": {
+            "type": "integer"
+           },
+           "share": {
+            "type": "string"
+           }
+          },
+          "required": [
+           "mapped",
+           "inferred",
+           "share"
+          ],
+          "type": "object"
+         },
+         "towers": {
+          "type": [
+           "object",
+           "null"
+          ]
+         },
+         "year": {
+          "properties": {
+           "inferred": {
+            "type": "integer"
+           },
+           "mapped": {
+            "type": "integer"
+           },
+           "share": {
+            "type": "string"
+           }
+          },
+          "required": [
+           "mapped",
+           "inferred",
+           "share"
+          ],
+          "type": "object"
+         }
+        },
+        "required": [
+         "lifts",
+         "in_a_ski_area",
+         "length_km",
+         "class",
+         "occupancy",
+         "capacity",
+         "duration",
+         "speed",
+         "grip",
+         "year",
+         "maker",
+         "towers"
+        ],
+        "type": "object"
+       },
+       "by_class": {
+        "additionalProperties": {
+         "properties": {
+          "capacity": {
+           "properties": {
+            "inferred": {
+             "type": "integer"
+            },
+            "mapped": {
+             "type": "integer"
+            },
+            "share": {
+             "type": "string"
+            }
+           },
+           "required": [
+            "mapped",
+            "inferred",
+            "share"
+           ],
+           "type": "object"
+          },
+          "class": {
+           "properties": {
+            "inferred": {
+             "type": "integer"
+            },
+            "mapped": {
+             "type": "integer"
+            },
+            "share": {
+             "type": "string"
+            }
+           },
+           "required": [
+            "mapped",
+            "inferred",
+            "share"
+           ],
+           "type": "object"
+          },
+          "duration": {
+           "properties": {
+            "inferred": {
+             "type": "integer"
+            },
+            "mapped": {
+             "type": "integer"
+            },
+            "share": {
+             "type": "string"
+            }
+           },
+           "required": [
+            "mapped",
+            "inferred",
+            "share"
+           ],
+           "type": "object"
+          },
+          "grip": {
+           "properties": {
+            "inferred": {
+             "type": "integer"
+            },
+            "mapped": {
+             "type": "integer"
+            },
+            "share": {
+             "type": "string"
+            }
+           },
+           "required": [
+            "mapped",
+            "inferred",
+            "share"
+           ],
+           "type": "object"
+          },
+          "in_a_ski_area": {
+           "type": "integer"
+          },
+          "length_km": {
+           "type": "string"
+          },
+          "lifts": {
+           "type": "integer"
+          },
+          "maker": {
+           "properties": {
+            "inferred": {
+             "type": "integer"
+            },
+            "mapped": {
+             "type": "integer"
+            },
+            "share": {
+             "type": "string"
+            }
+           },
+           "required": [
+            "mapped",
+            "inferred",
+            "share"
+           ],
+           "type": "object"
+          },
+          "occupancy": {
+           "properties": {
+            "inferred": {
+             "type": "integer"
+            },
+            "mapped": {
+             "type": "integer"
+            },
+            "share": {
+             "type": "string"
+            }
+           },
+           "required": [
+            "mapped",
+            "inferred",
+            "share"
+           ],
+           "type": "object"
+          },
+          "speed": {
+           "properties": {
+            "inferred": {
+             "type": "integer"
+            },
+            "mapped": {
+             "type": "integer"
+            },
+            "share": {
+             "type": "string"
+            }
+           },
+           "required": [
+            "mapped",
+            "inferred",
+            "share"
+           ],
+           "type": "object"
+          },
+          "towers": {
+           "type": [
+            "object",
+            "null"
+           ]
+          },
+          "year": {
+           "properties": {
+            "inferred": {
+             "type": "integer"
+            },
+            "mapped": {
+             "type": "integer"
+            },
+            "share": {
+             "type": "string"
+            }
+           },
+           "required": [
+            "mapped",
+            "inferred",
+            "share"
+           ],
+           "type": "object"
+          }
+         },
+         "required": [
+          "lifts",
+          "in_a_ski_area",
+          "length_km",
+          "class",
+          "occupancy",
+          "capacity",
+          "duration",
+          "speed",
+          "grip",
+          "year",
+          "maker",
+          "towers"
+         ],
+         "type": "object"
+        },
+        "type": "object"
+       },
+       "operating": {
+        "type": "integer"
+       },
+       "total": {
+        "type": "integer"
+       }
+      },
+      "required": [
+       "total",
+       "by_status",
+       "operating",
+       "by_class",
+       "all_classes"
+      ],
+      "type": "object"
+     },
+     "openskidata_crosscheck": {
+      "properties": {
+       "status": {
+        "enum": [
+         "run",
+         "not run"
+        ]
+       }
+      },
+      "required": [
+       "status"
+      ],
+      "type": "object"
+     },
+     "pistes": {
+      "required": [
+       "downhill",
+       "nordic",
+       "other"
+      ],
+      "type": "object"
+     },
+     "registry": {
+      "required": [
+       "rows",
+       "rows_joined_by_number",
+       "join_rate_by_number",
+       "join_rate_with_inferred",
+       "hand_measured_join_rate",
+       "at_least_hand_measured",
+       "by_category",
+       "holdout"
+      ],
+      "type": "object"
+     },
+     "ski_areas": {
+      "required": [
+       "total",
+       "with_geometry",
+       "without_geometry"
+      ],
+      "type": "object"
+     }
+    },
+    "required": [
+     "snapshot",
+     "backbone",
+     "layers",
+     "inputs",
+     "lifts",
+     "pistes",
+     "ski_areas",
+     "openskidata_crosscheck"
+    ],
+    "type": "object"
+   },
+   "type": "object"
+  },
+  "generator": {
+   "type": "string"
+  },
+  "parameters": {
+   "type": "object"
+  },
+  "pilots": {
+   "items": {
+    "required": [
+     "slug",
+     "country",
+     "ski_area",
+     "counts",
+     "checks"
+    ],
+    "type": "object"
+   },
+   "type": "array"
+  },
+  "schema": {
+   "const": "swside.ski-report/1"
+  }
+ },
+ "required": [
+  "schema",
+  "generator",
+  "countries",
+  "pilots",
+  "parameters"
+ ],
+ "title": "Ski index completeness report",
+ "type": "object"
+}

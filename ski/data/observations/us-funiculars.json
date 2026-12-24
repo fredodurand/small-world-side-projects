@@ -1,0 +1,16 @@
+{
+ "about": "Ten of the United States records tagged railway=funicular, looked at by an agent session on 2026-12-24 (brief 01, check 4). Judged from each record's name, state, locality, length and ski-area membership in OpenSkiData; no imagery was opened.",
+ "conclusion": "The tag is used correctly, but the class is not a class of ski lifts: nine of the ten are city inclines, cable-hauled people movers between hotels, rides and conveyors in amusement parks, a mine relic, or fragments a few metres long. Only the one grouped in a ski area is at a resort. Recommendation for lane S4: treat a funicular as ski infrastructure only when a ski-area record groups it; the index keeps them all and the report counts both.",
+ "observations": [
+  {"basis": "observed", "note": "name and city; 106 m piece of a longer line", "osm": "osm:way/477543675", "what": "tourist incline railway on a city hillside"},
+  {"basis": "observed", "note": "name and position inside a theme park; 33 m; not checked on imagery", "osm": "osm:way/726016162", "what": "people mover or ride inside an amusement park"},
+  {"basis": "observed", "note": "name and city; 83 m piece", "osm": "osm:way/833629681", "what": "urban incline railway"},
+  {"basis": "observed", "note": "name; a 3 m fragment of the line", "osm": "osm:way/1554930049", "what": "cable-hauled people mover between casino hotels"},
+  {"basis": "observed", "note": "no name, 1 m long, in a city: cannot be a lift of any kind at that length", "osm": "osm:way/101461163", "what": "fragment of unknown purpose"},
+  {"basis": "observed", "note": "name; 29 m piece", "osm": "osm:way/1431583950", "what": "cable-hauled people mover between casino hotels"},
+  {"basis": "observed", "note": "no name; grouped in a ski area; 112 m", "osm": "osm:way/1210150102", "what": "short funicular at a ski resort"},
+  {"basis": "observed", "note": "its own name says abandoned although the record counts as operating; 10 m", "osm": "osm:way/1210543771", "what": "remains of a mine incline"},
+  {"basis": "observed", "note": "name; 67 m; in a city park area", "osm": "osm:way/944451121", "what": "conveyor that returns rafts at a water ride"},
+  {"basis": "observed", "note": "name; 47 m piece of the same line as way 1431583950", "osm": "osm:way/1431583942", "what": "cable-hauled people mover between casino hotels"}
+ ]
+}
