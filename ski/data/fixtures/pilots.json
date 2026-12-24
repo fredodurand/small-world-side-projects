@@ -1,0 +1,10 @@
+{
+ "pilots": [
+  {"country": "us", "ski_area": "Bousquet Mountain", "slug": "bousquet"},
+  {"country": "fr", "ski_area": "Col de Porte", "slug": "col-de-porte"},
+  {"country": "us", "ski_area": "Killington Resort", "slug": "killington"},
+  {"country": "fr", "ski_area": "La Clusaz", "slug": "la-clusaz"},
+  {"country": "us", "ski_area": "Vail", "slug": "vail"},
+  {"country": "fr", "ski_area": "Val Thorens - Orelle", "slug": "val-thorens"}
+ ]
+}
