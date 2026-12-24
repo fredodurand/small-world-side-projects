@@ -1,0 +1,90 @@
+{
+ "$id": "swside.sources/1",
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "additionalProperties": false,
+ "properties": {
+  "files": {
+   "items": {
+    "additionalProperties": false,
+    "else": {
+     "required": [
+      "error"
+     ]
+    },
+    "if": {
+     "properties": {
+      "status": {
+       "const": "ok"
+      }
+     }
+    },
+    "properties": {
+     "bytes": {
+      "minimum": 0,
+      "type": "integer"
+     },
+     "date": {
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+      "type": "string"
+     },
+     "deleted_after_filter": {
+      "type": "boolean"
+     },
+     "error": {
+      "type": "string"
+     },
+     "filtered_bytes": {
+      "type": "integer"
+     },
+     "filtered_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+     },
+     "key": {
+      "type": "string"
+     },
+     "note": {
+      "type": "string"
+     },
+     "sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+     },
+     "status": {
+      "enum": [
+       "ok",
+       "failed"
+      ]
+     },
+     "url": {
+      "pattern": "^https://",
+      "type": "string"
+     }
+    },
+    "required": [
+     "key",
+     "url",
+     "date",
+     "status"
+    ],
+    "then": {
+     "required": [
+      "bytes",
+      "sha256"
+     ]
+    },
+    "type": "object"
+   },
+   "type": "array"
+  },
+  "schema": {
+   "const": "swside.sources/1"
+  }
+ },
+ "required": [
+  "schema",
+  "files"
+ ],
+ "title": "Download inventory",
+ "type": "object"
+}

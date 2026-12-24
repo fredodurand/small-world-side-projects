@@ -82,13 +82,15 @@ class FetchFailed(Exception):
 
 # --- inventory ---------------------------------------------------------------------------------------------
 
-def load_inventory(path: Path = SOURCES_JSON) -> dict:
+def load_inventory(path: Path | None = None) -> dict:
+    path = path or SOURCES_JSON
     if path.exists():
         return json.loads(path.read_text(encoding="utf-8"))
     return {"schema": SOURCES_SCHEMA, "files": []}
 
 
-def save_inventory(inv: dict, path: Path = SOURCES_JSON) -> None:
+def save_inventory(inv: dict, path: Path | None = None) -> None:
+    path = path or SOURCES_JSON
     inv["files"].sort(key=lambda e: (e["key"], e["date"], e["url"]))
     common.write_canonical(path, inv, indent=1)
 
@@ -307,6 +309,8 @@ def fetch_osm(country: str, inv: dict, regions=None) -> list[Path]:
             done.append(filtered)
     for f in failures:
         print("osm:", f, file=sys.stderr)
+    if failures and not done:
+        raise FetchFailed(f"none of the {len(failures)} extracts could be fetched")
     return done
 
 

@@ -1,0 +1,153 @@
+{
+ "$id": "swside.ski-index/1",
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "additionalProperties": false,
+ "description": "Header of a country index; the records are in records.jsonl beside it, one canonical JSON object per line.",
+ "properties": {
+  "areas": {
+   "additionalProperties": {
+    "required": [
+     "name",
+     "bounds"
+    ],
+    "type": "object"
+   },
+   "description": "Ski areas that group lifts or runs: name and the bounds of those lifts and runs.",
+   "type": "object"
+  },
+  "attached": {
+   "additionalProperties": {
+    "items": {
+     "type": "integer"
+    },
+    "type": "array"
+   },
+   "description": "Lift way to the station nodes its source attaches to it.",
+   "type": "object"
+  },
+  "attribution": {
+   "items": {
+    "type": "string"
+   },
+   "type": "array"
+  },
+  "backbone": {
+   "enum": [
+    "osm",
+    "openskidata"
+   ]
+  },
+  "cell_e7": {
+   "minimum": 1,
+   "type": "integer"
+  },
+  "cells": {
+   "additionalProperties": {
+    "items": {
+     "type": "integer"
+    },
+    "type": "array"
+   },
+   "description": "Grid cell `x,y` (floor of E7 coordinate / cell_e7) to the numbers of the records whose bounds touch it.",
+   "type": "object"
+  },
+  "country": {
+   "enum": [
+    "fr",
+    "us"
+   ]
+  },
+  "counts": {
+   "additionalProperties": {
+    "type": "integer"
+   },
+   "type": "object"
+  },
+  "generator": {
+   "type": "string"
+  },
+  "inputs": {
+   "items": {
+    "required": [
+     "key",
+     "date",
+     "sha256"
+    ],
+    "type": "object"
+   },
+   "type": "array"
+  },
+  "layers": {
+   "additionalProperties": {
+    "type": "boolean"
+   },
+   "type": "object"
+  },
+  "links": {
+   "additionalProperties": {
+    "items": {
+     "type": "integer"
+    },
+    "type": "array"
+   },
+   "description": "`ns:kind/id` to the numbers of the crosswalk records that name it.",
+   "type": "object"
+  },
+  "lookup": {
+   "additionalProperties": {
+    "type": "integer"
+   },
+   "description": "`ns:kind/id` to record number.",
+   "type": "object"
+  },
+  "offsets": {
+   "description": "Byte offset of each record line.",
+   "items": {
+    "minimum": 0,
+    "type": "integer"
+   },
+   "type": "array"
+  },
+  "omitted": {
+   "additionalProperties": {
+    "type": "integer"
+   },
+   "type": "object"
+  },
+  "records": {
+   "type": "integer"
+  },
+  "records_bytes": {
+   "type": "integer"
+  },
+  "schema": {
+   "const": "swside.ski-index/1"
+  },
+  "snapshot": {
+   "type": "string"
+  }
+ },
+ "required": [
+  "schema",
+  "generator",
+  "country",
+  "snapshot",
+  "backbone",
+  "layers",
+  "attribution",
+  "inputs",
+  "cell_e7",
+  "records",
+  "records_bytes",
+  "counts",
+  "omitted",
+  "offsets",
+  "cells",
+  "lookup",
+  "links",
+  "attached",
+  "areas"
+ ],
+ "title": "Ski index header (index.json)",
+ "type": "object"
+}

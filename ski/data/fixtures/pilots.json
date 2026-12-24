@@ -1,10 +1,26 @@
 {
+ "about": "The pilot places of ski/PLAN.md, each named by its ski-area record, with the counts documented in ski/DATA-SOURCES.md section 5. `fixture: false` marks a place that is checked but has no committed page.",
  "pilots": [
-  {"country": "us", "ski_area": "Bousquet Mountain", "slug": "bousquet"},
-  {"country": "fr", "ski_area": "Col de Porte", "slug": "col-de-porte"},
-  {"country": "us", "ski_area": "Killington Resort", "slug": "killington"},
-  {"country": "fr", "ski_area": "La Clusaz", "slug": "la-clusaz"},
-  {"country": "us", "ski_area": "Vail", "slug": "vail"},
-  {"country": "fr", "ski_area": "Val Thorens - Orelle", "slug": "val-thorens"}
+  {"country": "us", "ski_area": "Bousquet Mountain", "slug": "bousquet",
+   "documented": {"mapped_lifts_operating": 4, "by_type": {"chair_lift": 2, "magic_carpet": 2}, "towers": 19, "downhill_runs_with_difficulty": [19, 19]},
+   "notes": ["towers: documented 19 on 2 lifts; none in this index, which was built without an OpenStreetMap extract (pylons are not in OpenSkiData)."]},
+  {"country": "fr", "ski_area": "Col de Porte", "slug": "col-de-porte",
+   "documented": {"mapped_lifts_operating": 6, "registry_lifts": 4, "registry_resort": "COL DE PORTE"},
+   "notes": ["two ski-area records carry this name (1 lift and 5 lifts); the page covers both, which gives the documented 6.", "the window also holds 7 lifts that belong to no record of this name, so the page has 13 lift lines from the map source."]},
+  {"country": "us", "ski_area": "Killington Resort", "slug": "killington",
+   "documented": {"mapped_lifts_operating": 22, "towers": 267, "downhill_runs_with_difficulty": [196, 196]},
+   "notes": ["the ski-area record groups 23 lifts, 22 operating and 1 abandoned; the page holds all 23 with their status tag.", "towers: documented 267 on 17 lifts; none in this index (no OpenStreetMap extract).", "pistes are left out of the page to stay under 200 kB."]},
+  {"country": "fr", "ski_area": "La Clusaz", "slug": "la-clusaz",
+   "documented": {"mapped_lifts_operating": 51, "registry_lifts": 34, "registry_resort": "CLUSAZ (LA)"},
+   "notes": ["the ski-area record is wider than the registry resort: its 51 lifts join registry rows of three resorts (La Clusaz, L'Etale, Manigod Croix Fry), as ski/DATA-SOURCES.md already says.", "the page is trimmed to the ski area's lifts, their stations and registry rows to stay under 200 kB: no pistes, no BD TOPO lines, and complete.lifts is false."]},
+  {"country": "us", "ski_area": "Vail", "slug": "vail",
+   "documented": {"mapped_lifts_operating": 32, "by_type": {"chair_lift": 20, "gondola": 2, "magic_carpet": 6, "platter": 3, "t-bar": 1}, "towers": 422, "downhill_runs_with_difficulty": [337, 337]},
+   "notes": ["the ski-area record groups 38 lifts: 32 operating, 5 proposed and 1 abandoned; the page holds all 38 with their status tag.", "towers: documented 422 on 26 lifts; none in this index (no OpenStreetMap extract).", "pistes are left out of the page to stay under 200 kB."]},
+  {"country": "fr", "ski_area": "Val Thorens - Orelle", "slug": "val-thorens",
+   "documented": {"mapped_lifts_operating": 33, "registry_lifts": 29, "registry_resort": "VAL THORENS"},
+   "notes": ["the documented 33 mapped lifts are those of the ski-area record \"Val Thorens - Orelle\"; the record named \"Val Thorens\" alone groups 27. The registry's 29 rows are the resort VAL THORENS; ORELLE is a separate registry resort with 6 rows.", "the page is trimmed to the ski area's lifts, their stations and registry rows to stay under 200 kB: no pistes, no BD TOPO lines, and complete.lifts is false."]},
+  {"country": "fr", "ski_area": "Font-Romeu Pyrénées 2000, Font-Romeu", "slug": "font-romeu", "fixture": false,
+   "documented": {"mapped_lifts_operating": 25, "registry_lifts": 31, "registry_resort": "FONT ROMEU - P2000"},
+   "notes": ["checked because ski/DATA-SOURCES.md section 5 lists it; not one of the six pilots of ski/PLAN.md, so no page is committed."]}
  ]
 }

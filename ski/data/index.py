@@ -100,7 +100,8 @@ def _gather_openskidata(country, d: Path, have_osm: bool, present: set, areas_of
     iso = COUNTRY_ISO[country]
     out: list[dict] = []
     members: dict[str, list] = {}
-    info = {"lifts_in_country": 0, "lift_status": {}, "lift_types_operating": {}, "runs_in_country": 0,
+    info = {"lifts_in_country": 0, "lift_status": {}, "lift_types_operating": {}, "lift_types": {},
+            "runs_in_country": 0,
             "osm_lift_ways": [], "members_not_in_extract": 0}
 
     def note_members(rec, kind_role, props):
@@ -123,8 +124,9 @@ def _gather_openskidata(country, d: Path, have_osm: bool, present: set, areas_of
         info["lifts_in_country"] += 1
         status = way["tags"]["openskidata:status"]
         info["lift_status"][status] = info["lift_status"].get(status, 0) + 1
+        t = props["liftType"]
+        info["lift_types"][t] = info["lift_types"].get(t, 0) + 1
         if status == "operating":
-            t = props["liftType"]
             info["lift_types_operating"][t] = info["lift_types_operating"].get(t, 0) + 1
         area_ids = list(way.get("areas", []))
         kept = note_members(way, "lift", props)
@@ -242,7 +244,7 @@ def write_index(out_dir: Path, country: str, records: list[dict], info: dict, in
         "schema": INDEX_SCHEMA, "generator": GENERATOR, "country": country,
         "snapshot": dates[-1] if dates else "",
         "backbone": info["backbone"], "layers": info["layers"],
-        "attribution": [common.ATTRIBUTION[ns] for ns in sorted(set(info["namespaces"]))],
+        "attribution": sorted({common.ATTRIBUTION[ns] for ns in info["namespaces"]}),
         "inputs": sorted(({"key": e["key"], "date": e["date"], "sha256": e["sha256"]} for e in inputs),
                          key=lambda e: e["key"]),
         "cell_e7": cell_e7, "records": len(records), "records_bytes": pos,
@@ -522,6 +524,48 @@ def _page_node(rec: dict) -> dict:
     node = {k: v for k, v in rec.items() if k != "kind"}
     node.setdefault("tags", {})
     return node
+
+
+def check_page(page: dict) -> list[str]:
+    """What a JSON Schema cannot state about a page. Returns the problems found (empty when sound)."""
+    problems = []
+    win = page["window"]
+    if not (win["westE7"] < win["eastE7"] and win["southE7"] < win["northE7"]):
+        problems.append("window is empty or inverted")
+    for name in ("nodes", "ways", "relations", "registry"):
+        keys = [common.ns_id_key(r) for r in page[name]]
+        if keys != sorted(keys):
+            problems.append(f"{name} are not sorted by (ns, id)")
+        if len(set(keys)) != len(keys):
+            problems.append(f"{name} hold a duplicate identity")
+    xkeys = [crosswalk.sort_key(x) for x in page["crosswalks"]]
+    if xkeys != sorted(xkeys):
+        problems.append("crosswalks are not sorted")
+    n = len(page["nodes"])
+    for way in page["ways"]:
+        if any(not 0 <= r < n for r in way["refs"]):
+            problems.append(f"way {way['ns']}:{way['id']} has a ref outside nodes")
+        elif any(page["nodes"][r]["ns"] != way["ns"] for r in way["refs"]):
+            problems.append(f"way {way['ns']}:{way['id']} uses a node of another namespace")
+    have = {(r["ns"], kind, r["id"]) for group, kind in (("nodes", "node"), ("ways", "way"),
+                                                         ("relations", "relation"), ("registry", "row"))
+            for r in page[group]}
+    for rel in page["relations"]:
+        for m in rel["members"]:
+            if m["role"] in ("outer", "inner") and tuple(m["ref"]) not in have:
+                problems.append(f"relation {rel['ns']}:{rel['id']} lacks its ring {m['ref']}")
+    linked = set()
+    for x in page["crosswalks"]:
+        if tuple(x["a"]) not in have and tuple(x["b"]) not in have:
+            problems.append(f"crosswalk {x['a']} - {x['b']} names nothing in the page")
+        linked.update((tuple(x["a"]), tuple(x["b"])))
+    for row in page["registry"]:
+        if (row["ns"], "row", row["id"]) not in linked:
+            problems.append(f"registry row {row['id']} is in the page without a crosswalk")
+    if page["source"].get("backbone") == "openskidata" and (page["complete"].get("towers")
+                                                            or page["complete"].get("snow_guns")):
+        problems.append("towers or snow guns declared complete on a page without an OpenStreetMap extract")
+    return problems
 
 
 def write_page(path: Path, page: dict) -> None:

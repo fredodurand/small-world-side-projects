@@ -280,6 +280,9 @@ def ski_area_record(feat: dict) -> list[dict]:
         tags["wikidata"] = str(props["wikidataID"])
     _common_tags(props, tags)
     has_osm = bool(osm_sources(props))
+    # Where the area comes from, without the third-party list's identifiers.
+    tags["openskidata:source"] = ("openstreetmap" if has_osm else
+                                  "third-party-list" if props.get("sources") else "generated")
     rec = {"kind": "relation", "ns": NS, "id": aid, "basis": "mapped", "tags": tags, "type": "resort_area",
            "members": []}
     out = [rec]

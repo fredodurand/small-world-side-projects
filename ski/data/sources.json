@@ -51,6 +51,13 @@
    "url": "https://www.strmtg.developpement-durable.gouv.fr/IMG/xlsx/site_extract_cairn_appareils-2026-08-01.xlsx"
   },
   {
+   "date": "2026-12-24",
+   "error": "ConnectionResetError: [Errno 104] Connection reset by peer",
+   "key": "geofabrik/fr/corse",
+   "status": "failed",
+   "url": "https://download.geofabrik.de/europe/france/corse-latest.osm.pbf"
+  },
+  {
    "bytes": 128343388,
    "date": "2026-12-24",
    "key": "openskidata/lifts.geojson",

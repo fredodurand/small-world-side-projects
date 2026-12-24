@@ -1,0 +1,2811 @@
+{
+ "countries": {
+  "fr": {
+   "backbone": "openskidata",
+   "inputs": [
+    {
+     "date": "2026-12-24",
+     "key": "bdtopo/transport_par_cable/000000",
+     "sha256": "8054d1a8c8a0f9516ce090e8ac571fd70dd064b56c015867809aecc59f91a89c"
+    },
+    {
+     "date": "2026-12-24",
+     "key": "bdtopo/transport_par_cable/001000",
+     "sha256": "df4480d2ed4b894a56954aaa03c7f242154c62eec48a3cf9b650bed2131d7e94"
+    },
+    {
+     "date": "2026-12-24",
+     "key": "bdtopo/transport_par_cable/002000",
+     "sha256": "cb5ca50dd50e63e4aa443435c7b8c00d975fe305727695a596c72453ace8e321"
+    },
+    {
+     "date": "2026-12-24",
+     "key": "bdtopo/transport_par_cable/003000",
+     "sha256": "f48c92a364f2702495a83a19b0a04b631748ca5519d22e9c2daa3b1c69e27f6c"
+    },
+    {
+     "date": "2026-12-24",
+     "key": "cairn/registry",
+     "sha256": "5efeafa99610a049f9cd5810a3a20324bc22ece27636f512ce0c9edeb78afd2d"
+    },
+    {
+     "date": "2026-12-24",
+     "key": "openskidata/lifts.geojson",
+     "sha256": "87645af50bb702b1fce32534cde567510ef1fa26cfef413b99c3989402572fa4"
+    },
+    {
+     "date": "2026-12-24",
+     "key": "openskidata/runs.geojson",
+     "sha256": "d9645b9a20480c854b1300e37d308bd73f1b06a124c37355670e531561f62b8c"
+    },
+    {
+     "date": "2026-12-24",
+     "key": "openskidata/ski_areas.geojson",
+     "sha256": "980949bf616eafa4205c38da23f5c45b01a9ec1f82d5249808f80681c36e604d"
+    }
+   ],
+   "layers": {
+    "areas": true,
+    "lifts": true,
+    "pistes": true,
+    "snow_guns": false,
+    "stations": true,
+    "towers": false
+   },
+   "lifts": {
+    "all_classes": {
+     "capacity": {
+      "inferred": 46,
+      "mapped": 2718,
+      "share": "0.831"
+     },
+     "class": {
+      "inferred": 254,
+      "mapped": 2809,
+      "share": "0.920"
+     },
+     "duration": {
+      "inferred": 0,
+      "mapped": 923,
+      "share": "0.277"
+     },
+     "grip": {
+      "inferred": 108,
+      "mapped": 2634,
+      "share": "0.824"
+     },
+     "in_a_ski_area": 3058,
+     "length_km": "2318.0",
+     "lifts": 3328,
+     "maker": {
+      "inferred": 113,
+      "mapped": 2617,
+      "share": "0.820"
+     },
+     "occupancy": {
+      "inferred": 0,
+      "mapped": 1316,
+      "share": "0.395"
+     },
+     "speed": {
+      "inferred": 113,
+      "mapped": 2616,
+      "share": "0.820"
+     },
+     "towers": null,
+     "year": {
+      "inferred": 109,
+      "mapped": 2642,
+      "share": "0.827"
+     }
+    },
+    "by_class": {
+     "carpet": {
+      "capacity": {
+       "inferred": 18,
+       "mapped": 151,
+       "share": "0.428"
+      },
+      "class": {
+       "inferred": 0,
+       "mapped": 395,
+       "share": "1.000"
+      },
+      "duration": {
+       "inferred": 0,
+       "mapped": 43,
+       "share": "0.109"
+      },
+      "grip": {
+       "inferred": 36,
+       "mapped": 217,
+       "share": "0.641"
+      },
+      "in_a_ski_area": 380,
+      "length_km": "40.4",
+      "lifts": 395,
+      "maker": {
+       "inferred": 36,
+       "mapped": 217,
+       "share": "0.641"
+      },
+      "occupancy": {
+       "inferred": 0,
+       "mapped": 14,
+       "share": "0.035"
+      },
+      "speed": {
+       "inferred": 36,
+       "mapped": 217,
+       "share": "0.641"
+      },
+      "towers": null,
+      "year": {
+       "inferred": 36,
+       "mapped": 221,
+       "share": "0.651"
+      }
+     },
+     "chair (class not mapped)": {
+      "capacity": {
+       "inferred": 0,
+       "mapped": 21,
+       "share": "0.778"
+      },
+      "class": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      },
+      "duration": {
+       "inferred": 0,
+       "mapped": 11,
+       "share": "0.407"
+      },
+      "grip": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      },
+      "in_a_ski_area": 26,
+      "length_km": "30.9",
+      "lifts": 27,
+      "maker": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      },
+      "occupancy": {
+       "inferred": 0,
+       "mapped": 24,
+       "share": "0.889"
+      },
+      "speed": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      },
+      "towers": null,
+      "year": {
+       "inferred": 0,
+       "mapped": 2,
+       "share": "0.074"
+      }
+     },
+     "chair_detachable": {
+      "capacity": {
+       "inferred": 3,
+       "mapped": 380,
+       "share": "0.997"
+      },
+      "class": {
+       "inferred": 4,
+       "mapped": 380,
+       "share": "1.000"
+      },
+      "duration": {
+       "inferred": 0,
+       "mapped": 231,
+       "share": "0.602"
+      },
+      "grip": {
+       "inferred": 4,
+       "mapped": 380,
+       "share": "1.000"
+      },
+      "in_a_ski_area": 384,
+      "length_km": "559.3",
+      "lifts": 384,
+      "maker": {
+       "inferred": 6,
+       "mapped": 373,
+       "share": "0.987"
+      },
+      "occupancy": {
+       "inferred": 0,
+       "mapped": 372,
+       "share": "0.969"
+      },
+      "speed": {
+       "inferred": 6,
+       "mapped": 373,
+       "share": "0.987"
+      },
+      "towers": null,
+      "year": {
+       "inferred": 5,
+       "mapped": 374,
+       "share": "0.987"
+      }
+     },
+     "chair_fixed": {
+      "capacity": {
+       "inferred": 4,
+       "mapped": 408,
+       "share": "0.998"
+      },
+      "class": {
+       "inferred": 14,
+       "mapped": 399,
+       "share": "1.000"
+      },
+      "duration": {
+       "inferred": 0,
+       "mapped": 170,
+       "share": "0.412"
+      },
+      "grip": {
+       "inferred": 14,
+       "mapped": 399,
+       "share": "1.000"
+      },
+      "in_a_ski_area": 412,
+      "length_km": "371.5",
+      "lifts": 413,
+      "maker": {
+       "inferred": 16,
+       "mapped": 394,
+       "share": "0.993"
+      },
+      "occupancy": {
+       "inferred": 0,
+       "mapped": 383,
+       "share": "0.927"
+      },
+      "speed": {
+       "inferred": 16,
+       "mapped": 394,
+       "share": "0.993"
+      },
+      "towers": null,
+      "year": {
+       "inferred": 15,
+       "mapped": 395,
+       "share": "0.993"
+      }
+     },
+     "chair_gondola_mix": {
+      "capacity": {
+       "inferred": 0,
+       "mapped": 25,
+       "share": "1.000"
+      },
+      "class": {
+       "inferred": 0,
+       "mapped": 25,
+       "share": "1.000"
+      },
+      "duration": {
+       "inferred": 0,
+       "mapped": 15,
+       "share": "0.600"
+      },
+      "grip": {
+       "inferred": 1,
+       "mapped": 24,
+       "share": "1.000"
+      },
+      "in_a_ski_area": 25,
+      "length_km": "37.7",
+      "lifts": 25,
+      "maker": {
+       "inferred": 1,
+       "mapped": 24,
+       "share": "1.000"
+      },
+      "occupancy": {
+       "inferred": 0,
+       "mapped": 18,
+       "share": "0.720"
+      },
+      "speed": {
+       "inferred": 1,
+       "mapped": 24,
+       "share": "1.000"
+      },
+      "towers": null,
+      "year": {
+       "inferred": 1,
+       "mapped": 24,
+       "share": "1.000"
+      }
+     },
+     "funicular": {
+      "capacity": {
+       "inferred": 1,
+       "mapped": 10,
+       "share": "0.085"
+      },
+      "class": {
+       "inferred": 0,
+       "mapped": 129,
+       "share": "1.000"
+      },
+      "duration": {
+       "inferred": 0,
+       "mapped": 3,
+       "share": "0.023"
+      },
+      "grip": {
+       "inferred": 1,
+       "mapped": 10,
+       "share": "0.085"
+      },
+      "in_a_ski_area": 38,
+      "length_km": "23.3",
+      "lifts": 129,
+      "maker": {
+       "inferred": 1,
+       "mapped": 10,
+       "share": "0.085"
+      },
+      "occupancy": {
+       "inferred": 0,
+       "mapped": 1,
+       "share": "0.008"
+      },
+      "speed": {
+       "inferred": 1,
+       "mapped": 10,
+       "share": "0.085"
+      },
+      "towers": null,
+      "year": {
+       "inferred": 0,
+       "mapped": 19,
+       "share": "0.147"
+      }
+     },
+     "gondola": {
+      "capacity": {
+       "inferred": 0,
+       "mapped": 178,
+       "share": "0.978"
+      },
+      "class": {
+       "inferred": 0,
+       "mapped": 182,
+       "share": "1.000"
+      },
+      "duration": {
+       "inferred": 0,
+       "mapped": 109,
+       "share": "0.599"
+      },
+      "grip": {
+       "inferred": 6,
+       "mapped": 154,
+       "share": "0.879"
+      },
+      "in_a_ski_area": 176,
+      "length_km": "276.9",
+      "lifts": 182,
+      "maker": {
+       "inferred": 6,
+       "mapped": 151,
+       "share": "0.863"
+      },
+      "occupancy": {
+       "inferred": 0,
+       "mapped": 173,
+       "share": "0.951"
+      },
+      "speed": {
+       "inferred": 6,
+       "mapped": 151,
+       "share": "0.863"
+      },
+      "towers": null,
+      "year": {
+       "inferred": 6,
+       "mapped": 153,
+       "share": "0.874"
+      }
+     },
+     "j_bar": {
+      "capacity": {
+       "inferred": 1,
+       "mapped": 1,
+       "share": "0.667"
+      },
+      "class": {
+       "inferred": 0,
+       "mapped": 3,
+       "share": "1.000"
+      },
+      "duration": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      },
+      "grip": {
+       "inferred": 1,
+       "mapped": 1,
+       "share": "0.667"
+      },
+      "in_a_ski_area": 2,
+      "length_km": "1.5",
+      "lifts": 3,
+      "maker": {
+       "inferred": 1,
+       "mapped": 1,
+       "share": "0.667"
+      },
+      "occupancy": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      },
+      "speed": {
+       "inferred": 1,
+       "mapped": 1,
+       "share": "0.667"
+      },
+      "towers": null,
+      "year": {
+       "inferred": 1,
+       "mapped": 1,
+       "share": "0.667"
+      }
+     },
+     "multi_rope_gondola": {
+      "capacity": {
+       "inferred": 0,
+       "mapped": 14,
+       "share": "1.000"
+      },
+      "class": {
+       "inferred": 0,
+       "mapped": 14,
+       "share": "1.000"
+      },
+      "duration": {
+       "inferred": 0,
+       "mapped": 13,
+       "share": "0.929"
+      },
+      "grip": {
+       "inferred": 0,
+       "mapped": 14,
+       "share": "1.000"
+      },
+      "in_a_ski_area": 12,
+      "length_km": "27.7",
+      "lifts": 14,
+      "maker": {
+       "inferred": 0,
+       "mapped": 14,
+       "share": "1.000"
+      },
+      "occupancy": {
+       "inferred": 0,
+       "mapped": 14,
+       "share": "1.000"
+      },
+      "speed": {
+       "inferred": 0,
+       "mapped": 14,
+       "share": "1.000"
+      },
+      "towers": null,
+      "year": {
+       "inferred": 0,
+       "mapped": 14,
+       "share": "1.000"
+      }
+     },
+     "platter": {
+      "capacity": {
+       "inferred": 7,
+       "mapped": 332,
+       "share": "1.000"
+      },
+      "class": {
+       "inferred": 211,
+       "mapped": 128,
+       "share": "1.000"
+      },
+      "duration": {
+       "inferred": 0,
+       "mapped": 83,
+       "share": "0.245"
+      },
+      "grip": {
+       "inferred": 15,
+       "mapped": 324,
+       "share": "1.000"
+      },
+      "in_a_ski_area": 338,
+      "length_km": "112.7",
+      "lifts": 339,
+      "maker": {
+       "inferred": 15,
+       "mapped": 324,
+       "share": "1.000"
+      },
+      "occupancy": {
+       "inferred": 0,
+       "mapped": 56,
+       "share": "0.165"
+      },
+      "speed": {
+       "inferred": 15,
+       "mapped": 323,
+       "share": "0.997"
+      },
+      "towers": null,
+      "year": {
+       "inferred": 15,
+       "mapped": 324,
+       "share": "1.000"
+      }
+     },
+     "platter_detachable": {
+      "capacity": {
+       "inferred": 10,
+       "mapped": 976,
+       "share": "1.000"
+      },
+      "class": {
+       "inferred": 24,
+       "mapped": 962,
+       "share": "1.000"
+      },
+      "duration": {
+       "inferred": 0,
+       "mapped": 182,
+       "share": "0.185"
+      },
+      "grip": {
+       "inferred": 23,
+       "mapped": 963,
+       "share": "1.000"
+      },
+      "in_a_ski_area": 980,
+      "length_km": "628.0",
+      "lifts": 986,
+      "maker": {
+       "inferred": 24,
+       "mapped": 962,
+       "share": "1.000"
+      },
+      "occupancy": {
+       "inferred": 0,
+       "mapped": 159,
+       "share": "0.161"
+      },
+      "speed": {
+       "inferred": 24,
+       "mapped": 962,
+       "share": "1.000"
+      },
+      "towers": null,
+      "year": {
+       "inferred": 23,
+       "mapped": 963,
+       "share": "1.000"
+      }
+     },
+     "rope_tow": {
+      "capacity": {
+       "inferred": 2,
+       "mapped": 94,
+       "share": "0.787"
+      },
+      "class": {
+       "inferred": 1,
+       "mapped": 121,
+       "share": "1.000"
+      },
+      "duration": {
+       "inferred": 0,
+       "mapped": 11,
+       "share": "0.090"
+      },
+      "grip": {
+       "inferred": 6,
+       "mapped": 84,
+       "share": "0.738"
+      },
+      "in_a_ski_area": 119,
+      "length_km": "20.3",
+      "lifts": 122,
+      "maker": {
+       "inferred": 6,
+       "mapped": 84,
+       "share": "0.738"
+      },
+      "occupancy": {
+       "inferred": 0,
+       "mapped": 7,
+       "share": "0.057"
+      },
+      "speed": {
+       "inferred": 6,
+       "mapped": 84,
+       "share": "0.738"
+      },
+      "towers": null,
+      "year": {
+       "inferred": 6,
+       "mapped": 84,
+       "share": "0.738"
+      }
+     },
+     "surface (class not mapped)": {
+      "capacity": {
+       "inferred": 0,
+       "mapped": 61,
+       "share": "0.256"
+      },
+      "class": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      },
+      "duration": {
+       "inferred": 0,
+       "mapped": 18,
+       "share": "0.076"
+      },
+      "grip": {
+       "inferred": 0,
+       "mapped": 1,
+       "share": "0.004"
+      },
+      "in_a_ski_area": 110,
+      "length_km": "97.5",
+      "lifts": 238,
+      "maker": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      },
+      "occupancy": {
+       "inferred": 0,
+       "mapped": 44,
+       "share": "0.185"
+      },
+      "speed": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      },
+      "towers": null,
+      "year": {
+       "inferred": 0,
+       "mapped": 5,
+       "share": "0.021"
+      }
+     },
+     "t_bar": {
+      "capacity": {
+       "inferred": 0,
+       "mapped": 14,
+       "share": "1.000"
+      },
+      "class": {
+       "inferred": 0,
+       "mapped": 14,
+       "share": "1.000"
+      },
+      "duration": {
+       "inferred": 0,
+       "mapped": 8,
+       "share": "0.571"
+      },
+      "grip": {
+       "inferred": 0,
+       "mapped": 14,
+       "share": "1.000"
+      },
+      "in_a_ski_area": 14,
+      "length_km": "10.9",
+      "lifts": 14,
+      "maker": {
+       "inferred": 0,
+       "mapped": 14,
+       "share": "1.000"
+      },
+      "occupancy": {
+       "inferred": 0,
+       "mapped": 6,
+       "share": "0.429"
+      },
+      "speed": {
+       "inferred": 0,
+       "mapped": 14,
+       "share": "1.000"
+      },
+      "towers": null,
+      "year": {
+       "inferred": 0,
+       "mapped": 14,
+       "share": "1.000"
+      }
+     },
+     "tram_reversible": {
+      "capacity": {
+       "inferred": 0,
+       "mapped": 53,
+       "share": "0.930"
+      },
+      "class": {
+       "inferred": 0,
+       "mapped": 57,
+       "share": "1.000"
+      },
+      "duration": {
+       "inferred": 0,
+       "mapped": 26,
+       "share": "0.456"
+      },
+      "grip": {
+       "inferred": 1,
+       "mapped": 49,
+       "share": "0.877"
+      },
+      "in_a_ski_area": 42,
+      "length_km": "79.5",
+      "lifts": 57,
+      "maker": {
+       "inferred": 1,
+       "mapped": 49,
+       "share": "0.877"
+      },
+      "occupancy": {
+       "inferred": 0,
+       "mapped": 45,
+       "share": "0.789"
+      },
+      "speed": {
+       "inferred": 1,
+       "mapped": 49,
+       "share": "0.877"
+      },
+      "towers": null,
+      "year": {
+       "inferred": 1,
+       "mapped": 49,
+       "share": "0.877"
+      }
+     }
+    },
+    "by_status": {
+     "abandoned": 77,
+     "disused": 122,
+     "operating": 3328,
+     "proposed": 7
+    },
+    "operating": 3328,
+    "total": 3534,
+    "towers_note": "not available: pylons come from OpenStreetMap extracts only, and none was read for this index"
+   },
+   "omitted": {},
+   "openskidata_crosscheck": {
+    "reason": "the index was built from OpenSkiData itself; no OpenStreetMap extract was read",
+    "status": "not run"
+   },
+   "openskidata_lift_features": {
+    "lift_status": {
+     "abandoned": 77,
+     "disused": 122,
+     "operating": 3340,
+     "proposed": 7
+    },
+    "lift_types": {
+     "cable_car": 63,
+     "chair_lift": 857,
+     "drag_lift": 742,
+     "funicular": 136,
+     "gondola": 204,
+     "j-bar": 18,
+     "magic_carpet": 387,
+     "mixed_lift": 27,
+     "platter": 978,
+     "railway": 12,
+     "rope_tow": 101,
+     "t-bar": 21
+    },
+    "lift_types_operating": {
+     "cable_car": 56,
+     "chair_lift": 826,
+     "drag_lift": 659,
+     "funicular": 128,
+     "gondola": 199,
+     "j-bar": 17,
+     "magic_carpet": 386,
+     "mixed_lift": 26,
+     "platter": 915,
+     "railway": 12,
+     "rope_tow": 96,
+     "t-bar": 20
+    },
+    "lifts_in_country": 3546
+   },
+   "pistes": {
+    "downhill": {
+     "area_geometry": 2036,
+     "count": 14754,
+     "difficulty": 14257,
+     "grooming": 4384,
+     "share_area_geometry": "0.138",
+     "share_difficulty": "0.966",
+     "share_grooming": "0.297",
+     "share_snowmaking_tagged": "0.027",
+     "snowmaking_tagged": 395,
+     "snowmaking_yes": 294
+    },
+    "nordic": {
+     "area_geometry": 4,
+     "count": 5744,
+     "difficulty": 4517,
+     "grooming": 4230,
+     "share_area_geometry": "0.001",
+     "share_difficulty": "0.786",
+     "share_grooming": "0.736",
+     "share_snowmaking_tagged": "0.000",
+     "snowmaking_tagged": 0,
+     "snowmaking_yes": 0
+    },
+    "other": {
+     "area_geometry": 190,
+     "count": 2506,
+     "difficulty": 824,
+     "grooming": 878,
+     "share_area_geometry": "0.076",
+     "share_difficulty": "0.329",
+     "share_grooming": "0.350",
+     "share_snowmaking_tagged": "0.002",
+     "snowmaking_tagged": 4,
+     "snowmaking_yes": 3
+    }
+   },
+   "record_counts": {
+    "bdtopo.lift": 3005,
+    "bdtopo.way": 64,
+    "crosswalk": 58115,
+    "openskidata.lift": 3534,
+    "openskidata.piste": 23004,
+    "openskidata.resort_area": 496,
+    "openskidata.station": 6621,
+    "openskidata.way": 310,
+    "row": 3344
+   },
+   "registry": {
+    "at_least_hand_measured": true,
+    "bdtopo": {
+     "identifiers_not_in_registry": 147,
+     "identifiers_other_prefix": 35,
+     "lines": 3069,
+     "rows_joined": 2391
+    },
+    "by_category": {
+     "ASC": {
+      "bdtopo": 0,
+      "class": "funicular",
+      "inferred": 0,
+      "mapped": 0,
+      "rows": 3,
+      "share_by_number": "0.000",
+      "share_joined": "0.000",
+      "share_with_bdtopo_line": "0.000"
+     },
+     "CFC": {
+      "bdtopo": 0,
+      "class": "none",
+      "inferred": 0,
+      "mapped": 0,
+      "rows": 5,
+      "share_by_number": "0.000",
+      "share_joined": "0.000",
+      "share_with_bdtopo_line": "0.000"
+     },
+     "DMD": {
+      "bdtopo": 6,
+      "class": "multi_rope_gondola",
+      "inferred": 0,
+      "mapped": 6,
+      "rows": 6,
+      "share_by_number": "1.000",
+      "share_joined": "1.000",
+      "share_with_bdtopo_line": "1.000"
+     },
+     "DMV": {
+      "bdtopo": 4,
+      "class": "tram_reversible",
+      "inferred": 1,
+      "mapped": 3,
+      "rows": 4,
+      "share_by_number": "0.750",
+      "share_joined": "1.000",
+      "share_with_bdtopo_line": "1.000"
+     },
+     "EDS": {
+      "bdtopo": 0,
+      "class": "none",
+      "inferred": 0,
+      "mapped": 0,
+      "rows": 1,
+      "share_by_number": "0.000",
+      "share_joined": "0.000",
+      "share_with_bdtopo_line": "0.000"
+     },
+     "FUN": {
+      "bdtopo": 0,
+      "class": "funicular",
+      "inferred": 1,
+      "mapped": 4,
+      "rows": 25,
+      "share_by_number": "0.160",
+      "share_joined": "0.200",
+      "share_with_bdtopo_line": "0.000"
+     },
+     "RAC": {
+      "bdtopo": 13,
+      "class": "rope_tow",
+      "inferred": 5,
+      "mapped": 34,
+      "rows": 56,
+      "share_by_number": "0.607",
+      "share_joined": "0.696",
+      "share_with_bdtopo_line": "0.232"
+     },
+     "RAE": {
+      "bdtopo": 218,
+      "class": "platter",
+      "inferred": 11,
+      "mapped": 206,
+      "rows": 238,
+      "share_by_number": "0.866",
+      "share_joined": "0.912",
+      "share_with_bdtopo_line": "0.916"
+     },
+     "RCAB": {
+      "bdtopo": 6,
+      "class": "rope_tow",
+      "inferred": 0,
+      "mapped": 8,
+      "rows": 34,
+      "share_by_number": "0.235",
+      "share_joined": "0.235",
+      "share_with_bdtopo_line": "0.176"
+     },
+     "RCOB": {
+      "bdtopo": 5,
+      "class": "rope_tow",
+      "inferred": 1,
+      "mapped": 40,
+      "rows": 231,
+      "share_by_number": "0.173",
+      "share_joined": "0.177",
+      "share_with_bdtopo_line": "0.022"
+     },
+     "RDP": {
+      "bdtopo": 1003,
+      "class": "platter_detachable",
+      "inferred": 25,
+      "mapped": 951,
+      "rows": 1015,
+      "share_by_number": "0.937",
+      "share_joined": "0.962",
+      "share_with_bdtopo_line": "0.988"
+     },
+     "RFP": {
+      "bdtopo": 123,
+      "class": "platter",
+      "inferred": 4,
+      "mapped": 129,
+      "rows": 160,
+      "share_by_number": "0.806",
+      "share_joined": "0.831",
+      "share_with_bdtopo_line": "0.769"
+     },
+     "TBA": {
+      "bdtopo": 2,
+      "class": "none",
+      "inferred": 0,
+      "mapped": 2,
+      "rows": 3,
+      "share_by_number": "0.667",
+      "share_joined": "0.667",
+      "share_with_bdtopo_line": "0.667"
+     },
+     "TBD": {
+      "bdtopo": 5,
+      "class": "multi_rope_gondola",
+      "inferred": 0,
+      "mapped": 5,
+      "rows": 5,
+      "share_by_number": "1.000",
+      "share_joined": "1.000",
+      "share_with_bdtopo_line": "1.000"
+     },
+     "TBP": {
+      "bdtopo": 4,
+      "class": "multi_rope_gondola",
+      "inferred": 1,
+      "mapped": 3,
+      "rows": 4,
+      "share_by_number": "0.750",
+      "share_joined": "1.000",
+      "share_with_bdtopo_line": "1.000"
+     },
+     "TBV": {
+      "bdtopo": 38,
+      "class": "tram_reversible",
+      "inferred": 0,
+      "mapped": 35,
+      "rows": 44,
+      "share_by_number": "0.795",
+      "share_joined": "0.795",
+      "share_with_bdtopo_line": "0.864"
+     },
+     "TCD": {
+      "bdtopo": 135,
+      "class": "gondola",
+      "inferred": 5,
+      "mapped": 130,
+      "rows": 153,
+      "share_by_number": "0.850",
+      "share_joined": "0.882",
+      "share_with_bdtopo_line": "0.882"
+     },
+     "TCP": {
+      "bdtopo": 6,
+      "class": "gondola",
+      "inferred": 0,
+      "mapped": 6,
+      "rows": 6,
+      "share_by_number": "1.000",
+      "share_joined": "1.000",
+      "share_with_bdtopo_line": "1.000"
+     },
+     "TMV": {
+      "bdtopo": 6,
+      "class": "tram_reversible",
+      "inferred": 0,
+      "mapped": 5,
+      "rows": 6,
+      "share_by_number": "0.833",
+      "share_joined": "0.833",
+      "share_with_bdtopo_line": "1.000"
+     },
+     "TPM": {
+      "bdtopo": 1,
+      "class": "none",
+      "inferred": 0,
+      "mapped": 1,
+      "rows": 1,
+      "share_by_number": "1.000",
+      "share_joined": "1.000",
+      "share_with_bdtopo_line": "1.000"
+     },
+     "TRSM": {
+      "bdtopo": 0,
+      "class": "carpet",
+      "inferred": 36,
+      "mapped": 203,
+      "rows": 509,
+      "share_by_number": "0.399",
+      "share_joined": "0.470",
+      "share_with_bdtopo_line": "0.000"
+     },
+     "TSCD": {
+      "bdtopo": 24,
+      "class": "chair_gondola_mix",
+      "inferred": 1,
+      "mapped": 24,
+      "rows": 26,
+      "share_by_number": "0.923",
+      "share_joined": "0.962",
+      "share_with_bdtopo_line": "0.923"
+     },
+     "TSD": {
+      "bdtopo": 378,
+      "class": "chair_detachable",
+      "inferred": 6,
+      "mapped": 361,
+      "rows": 386,
+      "share_by_number": "0.935",
+      "share_joined": "0.951",
+      "share_with_bdtopo_line": "0.979"
+     },
+     "TSF": {
+      "bdtopo": 414,
+      "class": "chair_fixed",
+      "inferred": 16,
+      "mapped": 386,
+      "rows": 423,
+      "share_by_number": "0.913",
+      "share_joined": "0.950",
+      "share_with_bdtopo_line": "0.979"
+     }
+    },
+    "hand_measured_join_rate": "0.760",
+    "holdout": {
+     "by_rule": {
+      "bdtopo-geometry+class+length": {
+       "right": 1890,
+       "unknowable": 312,
+       "wrong": 50
+      },
+      "resort+class+length+name": {
+       "right": 173,
+       "unknowable": 249,
+       "wrong": 9
+      }
+     },
+     "folds": 5,
+     "joined": 2122,
+     "right": 2063,
+     "rows_hidden": 2542,
+     "wrong": 59
+    },
+    "join_rate_by_number": "0.760",
+    "join_rate_with_inferred": "0.794",
+    "lifts": 3534,
+    "map_refs_not_in_registry": 127,
+    "parameters": {
+     "accept_resort_without_name": "no",
+     "endpoint_tolerance_m": "60.0",
+     "length_tolerance": "0.10",
+     "min_resort_share": "0.50"
+    },
+    "resorts": 301,
+    "resorts_with_a_ski_area": 217,
+    "rows": 3344,
+    "rows_ambiguous_by_bdtopo_geometry": 4,
+    "rows_ambiguous_by_resort": 55,
+    "rows_joined_by_bdtopo_geometry": 63,
+    "rows_joined_by_number": 2542,
+    "rows_joined_by_number_to_several_lifts": 78,
+    "rows_joined_by_resort": 0,
+    "rows_joined_by_resort_and_name": 50,
+    "rows_joined_to_a_map_lift": 2655,
+    "rows_single_candidate_by_resort_unconfirmed": 41,
+    "rows_with_map_lift_or_bdtopo": 2762,
+    "share_with_map_lift_or_bdtopo_line": "0.826"
+   },
+   "ski_areas": {
+    "operating_downhill": 274,
+    "operating_downhill_by_source": {
+     "generated": 8,
+     "openstreetmap": 250,
+     "third-party-list": 16
+    },
+    "operating_downhill_with_geometry": 121,
+    "total": 496,
+    "with_geometry": 138,
+    "without_geometry": 358
+   },
+   "snapshot": "2026-12-24",
+   "snow_guns": null
+  },
+  "us": {
+   "backbone": "openskidata",
+   "funiculars": {
+    "conclusion": "The tag is used correctly, but the class is not a class of ski lifts: nine of the ten are city inclines, cable-hauled people movers between hotels, rides and conveyors in amusement parks, a mine relic, or fragments a few metres long. Only the one grouped in a ski area is at a resort. Recommendation for lane S4: treat a funicular as ski infrastructure only when a ski-area record groups it; the index keeps them all and the report counts both.",
+    "in_a_ski_area": 11,
+    "median_length_m": "54",
+    "operating": 178,
+    "sample": [
+     {
+      "in_a_ski_area": false,
+      "length_m": "106",
+      "name": "Lookout Mountain Incline Railway",
+      "observed": {
+       "basis": "observed",
+       "note": "name and city; 106 m piece of a longer line",
+       "what": "tourist incline railway on a city hillside"
+      },
+      "osm": [
+       "osm:way/477543675"
+      ],
+      "record": "openskidata:way/00897e6b3624749e936e215673131bc92dbe62c0",
+      "state": "US-TN"
+     },
+     {
+      "in_a_ski_area": false,
+      "length_m": "33",
+      "name": "Magic Mover",
+      "observed": {
+       "basis": "observed",
+       "note": "name and position inside a theme park; 33 m; not checked on imagery",
+       "what": "people mover or ride inside an amusement park"
+      },
+      "osm": [
+       "osm:way/726016162"
+      ],
+      "record": "openskidata:way/18ffbca7e772d8785ddbc5a25b6129926db37a61",
+      "state": "US-CA"
+     },
+     {
+      "in_a_ski_area": false,
+      "length_m": "83",
+      "name": "Duquesne Incline",
+      "observed": {
+       "basis": "observed",
+       "note": "name and city; 83 m piece",
+       "what": "urban incline railway"
+      },
+      "osm": [
+       "osm:way/833629681"
+      ],
+      "record": "openskidata:way/32494780119daf31107f5333cbc8dc945c70e3a9",
+      "state": "US-PA"
+     },
+     {
+      "in_a_ski_area": false,
+      "length_m": "3",
+      "name": "Mandalay Bay Tram Express",
+      "observed": {
+       "basis": "observed",
+       "note": "name; a 3 m fragment of the line",
+       "what": "cable-hauled people mover between casino hotels"
+      },
+      "osm": [
+       "osm:way/1554930049"
+      ],
+      "record": "openskidata:way/461ceaa0e75b702671c5dd0f1316bd4b0402c78d",
+      "state": "US-NV"
+     },
+     {
+      "in_a_ski_area": false,
+      "length_m": "1",
+      "name": "",
+      "observed": {
+       "basis": "observed",
+       "note": "no name, 1 m long, in a city: cannot be a lift of any kind at that length",
+       "what": "fragment of unknown purpose"
+      },
+      "osm": [
+       "osm:way/101461163"
+      ],
+      "record": "openskidata:way/5e5cbfcb4c8fcca3962cdd77c7fda2683f991302",
+      "state": "US-WI"
+     },
+     {
+      "in_a_ski_area": false,
+      "length_m": "29",
+      "name": "Aria Express",
+      "observed": {
+       "basis": "observed",
+       "note": "name; 29 m piece",
+       "what": "cable-hauled people mover between casino hotels"
+      },
+      "osm": [
+       "osm:way/1431583950"
+      ],
+      "record": "openskidata:way/779c97be6a9312ca83a596e2675bc67d32735576",
+      "state": "US-NV"
+     },
+     {
+      "in_a_ski_area": true,
+      "length_m": "112",
+      "name": "",
+      "observed": {
+       "basis": "observed",
+       "note": "no name; grouped in a ski area; 112 m",
+       "what": "short funicular at a ski resort"
+      },
+      "osm": [
+       "osm:way/1210150102"
+      ],
+      "record": "openskidata:way/92c661b413f03653992a97815dd991be2074cdbb",
+      "state": "US-UT"
+     },
+     {
+      "in_a_ski_area": false,
+      "length_m": "10",
+      "name": "mine funicular (abandoned)",
+      "observed": {
+       "basis": "observed",
+       "note": "its own name says abandoned although the record counts as operating; 10 m",
+       "what": "remains of a mine incline"
+      },
+      "osm": [
+       "osm:way/1210543771"
+      ],
+      "record": "openskidata:way/a199b1d28585d1082cd91a53841b8df57883ac1b",
+      "state": "US-PA"
+     },
+     {
+      "in_a_ski_area": false,
+      "length_m": "67",
+      "name": "Raft Return",
+      "observed": {
+       "basis": "observed",
+       "note": "name; 67 m; in a city park area",
+       "what": "conveyor that returns rafts at a water ride"
+      },
+      "osm": [
+       "osm:way/944451121"
+      ],
+      "record": "openskidata:way/c070d4dc78bf64d6c799e3f3dd0a2f3c619ba4f4",
+      "state": "US-FL"
+     },
+     {
+      "in_a_ski_area": false,
+      "length_m": "47",
+      "name": "Aria Express",
+      "observed": {
+       "basis": "observed",
+       "note": "name; 47 m piece of the same line as way 1431583950",
+       "what": "cable-hauled people mover between casino hotels"
+      },
+      "osm": [
+       "osm:way/1431583942"
+      ],
+      "record": "openskidata:way/de3121c123b568980af56655669119d53d0b570e",
+      "state": "US-NV"
+     }
+    ],
+    "sample_rule": "sorted by record id, every (count // 10)-th, first ten",
+    "shorter_than_100_m": 124
+   },
+   "inputs": [
+    {
+     "date": "2026-12-24",
+     "key": "openskidata/lifts.geojson",
+     "sha256": "87645af50bb702b1fce32534cde567510ef1fa26cfef413b99c3989402572fa4"
+    },
+    {
+     "date": "2026-12-24",
+     "key": "openskidata/runs.geojson",
+     "sha256": "d9645b9a20480c854b1300e37d308bd73f1b06a124c37355670e531561f62b8c"
+    },
+    {
+     "date": "2026-12-24",
+     "key": "openskidata/ski_areas.geojson",
+     "sha256": "980949bf616eafa4205c38da23f5c45b01a9ec1f82d5249808f80681c36e604d"
+    }
+   ],
+   "layers": {
+    "areas": true,
+    "lifts": true,
+    "pistes": true,
+    "snow_guns": false,
+    "stations": true,
+    "towers": false
+   },
+   "lifts": {
+    "all_classes": {
+     "capacity": {
+      "inferred": 0,
+      "mapped": 403,
+      "share": "0.110"
+     },
+     "class": {
+      "inferred": 0,
+      "mapped": 1575,
+      "share": "0.428"
+     },
+     "duration": {
+      "inferred": 0,
+      "mapped": 526,
+      "share": "0.143"
+     },
+     "grip": {
+      "inferred": 0,
+      "mapped": 66,
+      "share": "0.018"
+     },
+     "in_a_ski_area": 3350,
+     "length_km": "2147.1",
+     "lifts": 3679,
+     "maker": {
+      "inferred": 0,
+      "mapped": 0,
+      "share": "0.000"
+     },
+     "occupancy": {
+      "inferred": 0,
+      "mapped": 1930,
+      "share": "0.525"
+     },
+     "speed": {
+      "inferred": 0,
+      "mapped": 0,
+      "share": "0.000"
+     },
+     "towers": null,
+     "year": {
+      "inferred": 0,
+      "mapped": 18,
+      "share": "0.005"
+     }
+    },
+    "by_class": {
+     "carpet": {
+      "capacity": {
+       "inferred": 0,
+       "mapped": 13,
+       "share": "0.020"
+      },
+      "class": {
+       "inferred": 0,
+       "mapped": 649,
+       "share": "1.000"
+      },
+      "duration": {
+       "inferred": 0,
+       "mapped": 17,
+       "share": "0.026"
+      },
+      "grip": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      },
+      "in_a_ski_area": 638,
+      "length_km": "51.6",
+      "lifts": 649,
+      "maker": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      },
+      "occupancy": {
+       "inferred": 0,
+       "mapped": 11,
+       "share": "0.017"
+      },
+      "speed": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      },
+      "towers": null,
+      "year": {
+       "inferred": 0,
+       "mapped": 2,
+       "share": "0.003"
+      }
+     },
+     "chair (class not mapped)": {
+      "capacity": {
+       "inferred": 0,
+       "mapped": 294,
+       "share": "0.149"
+      },
+      "class": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      },
+      "duration": {
+       "inferred": 0,
+       "mapped": 383,
+       "share": "0.194"
+      },
+      "grip": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      },
+      "in_a_ski_area": 1926,
+      "length_km": "1635.9",
+      "lifts": 1977,
+      "maker": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      },
+      "occupancy": {
+       "inferred": 0,
+       "mapped": 1735,
+       "share": "0.878"
+      },
+      "speed": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      },
+      "towers": null,
+      "year": {
+       "inferred": 0,
+       "mapped": 13,
+       "share": "0.007"
+      }
+     },
+     "chair_detachable": {
+      "capacity": {
+       "inferred": 0,
+       "mapped": 21,
+       "share": "0.467"
+      },
+      "class": {
+       "inferred": 0,
+       "mapped": 45,
+       "share": "1.000"
+      },
+      "duration": {
+       "inferred": 0,
+       "mapped": 27,
+       "share": "0.600"
+      },
+      "grip": {
+       "inferred": 0,
+       "mapped": 45,
+       "share": "1.000"
+      },
+      "in_a_ski_area": 45,
+      "length_km": "72.8",
+      "lifts": 45,
+      "maker": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      },
+      "occupancy": {
+       "inferred": 0,
+       "mapped": 45,
+       "share": "1.000"
+      },
+      "speed": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      },
+      "towers": null,
+      "year": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      }
+     },
+     "chair_fixed": {
+      "capacity": {
+       "inferred": 0,
+       "mapped": 14,
+       "share": "0.700"
+      },
+      "class": {
+       "inferred": 0,
+       "mapped": 20,
+       "share": "1.000"
+      },
+      "duration": {
+       "inferred": 0,
+       "mapped": 12,
+       "share": "0.600"
+      },
+      "grip": {
+       "inferred": 0,
+       "mapped": 20,
+       "share": "1.000"
+      },
+      "in_a_ski_area": 20,
+      "length_km": "17.1",
+      "lifts": 20,
+      "maker": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      },
+      "occupancy": {
+       "inferred": 0,
+       "mapped": 20,
+       "share": "1.000"
+      },
+      "speed": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      },
+      "towers": null,
+      "year": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      }
+     },
+     "chair_gondola_mix": {
+      "capacity": {
+       "inferred": 0,
+       "mapped": 2,
+       "share": "0.250"
+      },
+      "class": {
+       "inferred": 0,
+       "mapped": 8,
+       "share": "1.000"
+      },
+      "duration": {
+       "inferred": 0,
+       "mapped": 3,
+       "share": "0.375"
+      },
+      "grip": {
+       "inferred": 0,
+       "mapped": 1,
+       "share": "0.125"
+      },
+      "in_a_ski_area": 5,
+      "length_km": "9.4",
+      "lifts": 8,
+      "maker": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      },
+      "occupancy": {
+       "inferred": 0,
+       "mapped": 4,
+       "share": "0.500"
+      },
+      "speed": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      },
+      "towers": null,
+      "year": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      }
+     },
+     "funicular": {
+      "capacity": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      },
+      "class": {
+       "inferred": 0,
+       "mapped": 178,
+       "share": "1.000"
+      },
+      "duration": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      },
+      "grip": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      },
+      "in_a_ski_area": 11,
+      "length_km": "26.0",
+      "lifts": 178,
+      "maker": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      },
+      "occupancy": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      },
+      "speed": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      },
+      "towers": null,
+      "year": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      }
+     },
+     "gondola": {
+      "capacity": {
+       "inferred": 0,
+       "mapped": 36,
+       "share": "0.336"
+      },
+      "class": {
+       "inferred": 0,
+       "mapped": 107,
+       "share": "1.000"
+      },
+      "duration": {
+       "inferred": 0,
+       "mapped": 42,
+       "share": "0.393"
+      },
+      "grip": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      },
+      "in_a_ski_area": 70,
+      "length_km": "144.0",
+      "lifts": 107,
+      "maker": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      },
+      "occupancy": {
+       "inferred": 0,
+       "mapped": 73,
+       "share": "0.682"
+      },
+      "speed": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      },
+      "towers": null,
+      "year": {
+       "inferred": 0,
+       "mapped": 2,
+       "share": "0.019"
+      }
+     },
+     "j_bar": {
+      "capacity": {
+       "inferred": 0,
+       "mapped": 1,
+       "share": "0.059"
+      },
+      "class": {
+       "inferred": 0,
+       "mapped": 17,
+       "share": "1.000"
+      },
+      "duration": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      },
+      "grip": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      },
+      "in_a_ski_area": 17,
+      "length_km": "2.7",
+      "lifts": 17,
+      "maker": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      },
+      "occupancy": {
+       "inferred": 0,
+       "mapped": 1,
+       "share": "0.059"
+      },
+      "speed": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      },
+      "towers": null,
+      "year": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      }
+     },
+     "rope_tow": {
+      "capacity": {
+       "inferred": 0,
+       "mapped": 2,
+       "share": "0.005"
+      },
+      "class": {
+       "inferred": 0,
+       "mapped": 405,
+       "share": "1.000"
+      },
+      "duration": {
+       "inferred": 0,
+       "mapped": 11,
+       "share": "0.027"
+      },
+      "grip": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      },
+      "in_a_ski_area": 399,
+      "length_km": "59.0",
+      "lifts": 405,
+      "maker": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      },
+      "occupancy": {
+       "inferred": 0,
+       "mapped": 13,
+       "share": "0.032"
+      },
+      "speed": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      },
+      "towers": null,
+      "year": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      }
+     },
+     "surface (class not mapped)": {
+      "capacity": {
+       "inferred": 0,
+       "mapped": 7,
+       "share": "0.055"
+      },
+      "class": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      },
+      "duration": {
+       "inferred": 0,
+       "mapped": 10,
+       "share": "0.079"
+      },
+      "grip": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      },
+      "in_a_ski_area": 102,
+      "length_km": "34.8",
+      "lifts": 127,
+      "maker": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      },
+      "occupancy": {
+       "inferred": 0,
+       "mapped": 2,
+       "share": "0.016"
+      },
+      "speed": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      },
+      "towers": null,
+      "year": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      }
+     },
+     "t_bar": {
+      "capacity": {
+       "inferred": 0,
+       "mapped": 5,
+       "share": "0.047"
+      },
+      "class": {
+       "inferred": 0,
+       "mapped": 107,
+       "share": "1.000"
+      },
+      "duration": {
+       "inferred": 0,
+       "mapped": 9,
+       "share": "0.084"
+      },
+      "grip": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      },
+      "in_a_ski_area": 106,
+      "length_km": "52.3",
+      "lifts": 107,
+      "maker": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      },
+      "occupancy": {
+       "inferred": 0,
+       "mapped": 10,
+       "share": "0.093"
+      },
+      "speed": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      },
+      "towers": null,
+      "year": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      }
+     },
+     "tram_reversible": {
+      "capacity": {
+       "inferred": 0,
+       "mapped": 8,
+       "share": "0.205"
+      },
+      "class": {
+       "inferred": 0,
+       "mapped": 39,
+       "share": "1.000"
+      },
+      "duration": {
+       "inferred": 0,
+       "mapped": 12,
+       "share": "0.308"
+      },
+      "grip": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      },
+      "in_a_ski_area": 11,
+      "length_km": "41.4",
+      "lifts": 39,
+      "maker": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      },
+      "occupancy": {
+       "inferred": 0,
+       "mapped": 16,
+       "share": "0.410"
+      },
+      "speed": {
+       "inferred": 0,
+       "mapped": 0,
+       "share": "0.000"
+      },
+      "towers": null,
+      "year": {
+       "inferred": 0,
+       "mapped": 1,
+       "share": "0.026"
+      }
+     }
+    },
+    "by_status": {
+     "abandoned": 161,
+     "disused": 28,
+     "operating": 3679,
+     "proposed": 157
+    },
+    "operating": 3679,
+    "total": 4025,
+    "towers_note": "not available: pylons come from OpenStreetMap extracts only, and none was read for this index"
+   },
+   "omitted": {},
+   "openskidata_crosscheck": {
+    "reason": "the index was built from OpenSkiData itself; no OpenStreetMap extract was read",
+    "status": "not run"
+   },
+   "openskidata_lift_features": {
+    "lift_status": {
+     "abandoned": 161,
+     "disused": 28,
+     "operating": 3679,
+     "proposed": 157
+    },
+    "lift_types": {
+     "cable_car": 44,
+     "chair_lift": 2286,
+     "drag_lift": 57,
+     "funicular": 178,
+     "gondola": 128,
+     "j-bar": 18,
+     "magic_carpet": 658,
+     "mixed_lift": 9,
+     "platter": 80,
+     "rope_tow": 438,
+     "t-bar": 129
+    },
+    "lift_types_operating": {
+     "cable_car": 39,
+     "chair_lift": 2042,
+     "drag_lift": 57,
+     "funicular": 178,
+     "gondola": 107,
+     "j-bar": 17,
+     "magic_carpet": 649,
+     "mixed_lift": 8,
+     "platter": 70,
+     "rope_tow": 405,
+     "t-bar": 107
+    },
+    "lifts_in_country": 4025
+   },
+   "pistes": {
+    "downhill": {
+     "area_geometry": 1911,
+     "count": 25043,
+     "difficulty": 24271,
+     "grooming": 8784,
+     "share_area_geometry": "0.076",
+     "share_difficulty": "0.969",
+     "share_grooming": "0.351",
+     "share_snowmaking_tagged": "0.015",
+     "snowmaking_tagged": 373,
+     "snowmaking_yes": 369
+    },
+    "nordic": {
+     "area_geometry": 17,
+     "count": 15349,
+     "difficulty": 12490,
+     "grooming": 12858,
+     "share_area_geometry": "0.001",
+     "share_difficulty": "0.814",
+     "share_grooming": "0.838",
+     "share_snowmaking_tagged": "0.015",
+     "snowmaking_tagged": 235,
+     "snowmaking_yes": 232
+    },
+    "other": {
+     "area_geometry": 339,
+     "count": 3082,
+     "difficulty": 1351,
+     "grooming": 1318,
+     "share_area_geometry": "0.110",
+     "share_difficulty": "0.438",
+     "share_grooming": "0.428",
+     "share_snowmaking_tagged": "0.005",
+     "snowmaking_tagged": 15,
+     "snowmaking_yes": 15
+    }
+   },
+   "record_counts": {
+    "crosswalk": 71140,
+    "openskidata.lift": 4025,
+    "openskidata.piste": 43474,
+    "openskidata.resort_area": 2013,
+    "openskidata.station": 3534,
+    "openskidata.way": 548
+   },
+   "ski_areas": {
+    "operating_downhill": 584,
+    "operating_downhill_by_source": {
+     "generated": 4,
+     "openstreetmap": 461,
+     "third-party-list": 119
+    },
+    "operating_downhill_with_geometry": 398,
+    "total": 2013,
+    "with_geometry": 507,
+    "without_geometry": 1506
+   },
+   "snapshot": "2026-12-24",
+   "snow_guns": null
+  }
+ },
+ "generator": "ski-data/1",
+ "parameters": {
+  "hand_measured_join_rate": "0.760",
+  "max_plausible_span_m": "400"
+ },
+ "pilots": [
+  {
+   "checks": {
+    "by_type": {
+     "documented": {
+      "chair_lift": 2,
+      "magic_carpet": 2
+     },
+     "equal": true,
+     "found": {
+      "chair_lift": 2,
+      "magic_carpet": 2
+     }
+    },
+    "downhill_runs_with_difficulty": {
+     "documented": [
+      19,
+      19
+     ],
+     "equal": true,
+     "found": [
+      19,
+      19
+     ]
+    },
+    "mapped_lifts_operating": {
+     "documented": 4,
+     "equal": true,
+     "found": 4
+    },
+    "towers": {
+     "documented": 19,
+     "equal": false,
+     "found": null
+    }
+   },
+   "country": "us",
+   "counts": {
+    "by_type": {
+     "chair_lift": 2,
+     "magic_carpet": 2
+    },
+    "downhill_runs": 19,
+    "downhill_runs_with_difficulty": 19,
+    "lifts": 4,
+    "lifts_joined_to_registry": {
+     "inferred": 0,
+     "mapped": 0
+    },
+    "lifts_operating": 4,
+    "lifts_with_towers": null,
+    "registry_resorts_of_joined_lifts": {},
+    "ski_area_keys": [
+     "openskidata:relation/031a23bc9ebb837beed75b7c4237a2d966bb1684"
+    ],
+    "towers": null
+   },
+   "documented": {
+    "by_type": {
+     "chair_lift": 2,
+     "magic_carpet": 2
+    },
+    "downhill_runs_with_difficulty": [
+     19,
+     19
+    ],
+    "mapped_lifts_operating": 4,
+    "towers": 19
+   },
+   "fixture": {
+    "bytes": 37028,
+    "complete": {
+     "areas": true,
+     "lifts": true,
+     "pistes": true,
+     "snow_guns": false,
+     "stations": true,
+     "terrain": false,
+     "towers": false
+    },
+    "counts": {
+     "crosswalks": 34,
+     "lift": 4,
+     "nodes": 138,
+     "piste": 19,
+     "registry": 0,
+     "relations": 1,
+     "resort_area": 1,
+     "station": 5,
+     "ways": 24
+    },
+    "cut": {
+     "layers": [
+      "lifts",
+      "pistes",
+      "snow_guns",
+      "areas",
+      "other"
+     ],
+     "left_out": [],
+     "members_only": false,
+     "reason": "fullest cut within the fixture budget of 200000 bytes",
+     "ski_area": "Bousquet Mountain",
+     "ski_area_keys": [
+      "openskidata:relation/031a23bc9ebb837beed75b7c4237a2d966bb1684"
+     ]
+    },
+    "file": "fixtures/bousquet.json",
+    "sha256": "f39dc314f066a0982b08909de22bb3a2664db18f0df2076fd678edcee2ac1740"
+   },
+   "notes": [
+    "towers: documented 19 on 2 lifts; none in this index, which was built without an OpenStreetMap extract (pylons are not in OpenSkiData)."
+   ],
+   "ski_area": "Bousquet Mountain",
+   "slug": "bousquet"
+  },
+  {
+   "checks": {
+    "mapped_lifts_operating": {
+     "documented": 6,
+     "equal": true,
+     "found": 6
+    },
+    "registry_lifts": {
+     "documented": 4,
+     "equal": true,
+     "found": 4
+    }
+   },
+   "country": "fr",
+   "counts": {
+    "by_type": {
+     "chair_lift": 1,
+     "drag_lift": 2,
+     "j-bar": 2,
+     "magic_carpet": 1
+    },
+    "downhill_runs": 3,
+    "downhill_runs_with_difficulty": 3,
+    "lifts": 6,
+    "lifts_joined_to_registry": {
+     "inferred": 0,
+     "mapped": 3
+    },
+    "lifts_operating": 6,
+    "lifts_with_towers": null,
+    "registry_resorts_of_joined_lifts": {
+     "COL DE PORTE": 3
+    },
+    "ski_area_keys": [
+     "openskidata:relation/840b9d3dbdc95f1e40d5e8a6d2fe7d73cefcb5aa",
+     "openskidata:relation/ff4cc7ed1eb8a37e17bdfdaff12751fda4f77029"
+    ],
+    "towers": null
+   },
+   "documented": {
+    "mapped_lifts_operating": 6,
+    "registry_lifts": 4,
+    "registry_resort": "COL DE PORTE"
+   },
+   "fixture": {
+    "bytes": 182553,
+    "complete": {
+     "areas": true,
+     "lifts": true,
+     "pistes": true,
+     "snow_guns": false,
+     "stations": true,
+     "terrain": false,
+     "towers": false
+    },
+    "counts": {
+     "crosswalks": 68,
+     "lift": 13,
+     "nodes": 1103,
+     "piste": 17,
+     "registry": 3,
+     "relations": 2,
+     "resort_area": 2,
+     "station": 6,
+     "ways": 31
+    },
+    "cut": {
+     "layers": [
+      "lifts",
+      "pistes",
+      "snow_guns",
+      "areas",
+      "other"
+     ],
+     "left_out": [],
+     "members_only": false,
+     "reason": "fullest cut within the fixture budget of 200000 bytes",
+     "ski_area": "Col de Porte",
+     "ski_area_keys": [
+      "openskidata:relation/840b9d3dbdc95f1e40d5e8a6d2fe7d73cefcb5aa",
+      "openskidata:relation/ff4cc7ed1eb8a37e17bdfdaff12751fda4f77029"
+     ]
+    },
+    "file": "fixtures/col-de-porte.json",
+    "sha256": "f2cff576b61f2a3819a71cf88ee3529aa83211bff163dceb6f79199926783bfd"
+   },
+   "notes": [
+    "two ski-area records carry this name (1 lift and 5 lifts); the page covers both, which gives the documented 6.",
+    "the window also holds 7 lifts that belong to no record of this name, so the page has 13 lift lines from the map source."
+   ],
+   "registry_rows_by_resort": {
+    "COL DE PORTE": 4
+   },
+   "ski_area": "Col de Porte",
+   "slug": "col-de-porte"
+  },
+  {
+   "checks": {
+    "downhill_runs_with_difficulty": {
+     "documented": [
+      196,
+      196
+     ],
+     "equal": true,
+     "found": [
+      196,
+      196
+     ]
+    },
+    "mapped_lifts_operating": {
+     "documented": 22,
+     "equal": true,
+     "found": 22
+    },
+    "towers": {
+     "documented": 267,
+     "equal": false,
+     "found": null
+    }
+   },
+   "country": "us",
+   "counts": {
+    "by_type": {
+     "chair_lift": 14,
+     "gondola": 4,
+     "magic_carpet": 3,
+     "platter": 1
+    },
+    "downhill_runs": 196,
+    "downhill_runs_with_difficulty": 196,
+    "lifts": 23,
+    "lifts_joined_to_registry": {
+     "inferred": 0,
+     "mapped": 0
+    },
+    "lifts_operating": 22,
+    "lifts_with_towers": null,
+    "registry_resorts_of_joined_lifts": {},
+    "ski_area_keys": [
+     "openskidata:relation/ac774efde21231d04a2cd3a7b6cfd380dfcb4bef"
+    ],
+    "towers": null
+   },
+   "documented": {
+    "downhill_runs_with_difficulty": [
+     196,
+     196
+    ],
+    "mapped_lifts_operating": 22,
+    "towers": 267
+   },
+   "fixture": {
+    "bytes": 111762,
+    "complete": {
+     "areas": true,
+     "lifts": true,
+     "pistes": false,
+     "snow_guns": false,
+     "stations": true,
+     "terrain": false,
+     "towers": false
+    },
+    "counts": {
+     "crosswalks": 33,
+     "lift": 23,
+     "nodes": 555,
+     "registry": 0,
+     "relations": 1,
+     "resort_area": 1,
+     "station": 5,
+     "ways": 24
+    },
+    "cut": {
+     "layers": [
+      "lifts",
+      "snow_guns",
+      "areas"
+     ],
+     "left_out": [
+      "pistes",
+      "other"
+     ],
+     "members_only": false,
+     "reason": "fullest cut within the fixture budget of 200000 bytes",
+     "ski_area": "Killington Resort",
+     "ski_area_keys": [
+      "openskidata:relation/ac774efde21231d04a2cd3a7b6cfd380dfcb4bef"
+     ]
+    },
+    "file": "fixtures/killington.json",
+    "sha256": "834192c7713e60a1e4e6e531ce5fdacb0f78d8b2d703995445ca56e7368c9788"
+   },
+   "notes": [
+    "the ski-area record groups 23 lifts, 22 operating and 1 abandoned; the page holds all 23 with their status tag.",
+    "towers: documented 267 on 17 lifts; none in this index (no OpenStreetMap extract).",
+    "pistes are left out of the page to stay under 200 kB."
+   ],
+   "ski_area": "Killington Resort",
+   "slug": "killington"
+  },
+  {
+   "checks": {
+    "mapped_lifts_operating": {
+     "documented": 51,
+     "equal": true,
+     "found": 51
+    },
+    "registry_lifts": {
+     "documented": 34,
+     "equal": true,
+     "found": 34
+    }
+   },
+   "country": "fr",
+   "counts": {
+    "by_type": {
+     "cable_car": 1,
+     "chair_lift": 14,
+     "drag_lift": 2,
+     "gondola": 4,
+     "j-bar": 1,
+     "magic_carpet": 3,
+     "mixed_lift": 2,
+     "platter": 24
+    },
+    "downhill_runs": 148,
+    "downhill_runs_with_difficulty": 147,
+    "lifts": 51,
+    "lifts_joined_to_registry": {
+     "inferred": 0,
+     "mapped": 46
+    },
+    "lifts_operating": 51,
+    "lifts_with_towers": null,
+    "registry_resorts_of_joined_lifts": {
+     "CLUSAZ (LA)": 31,
+     "ETALE": 8,
+     "MANIGOD CROIX FRY": 7
+    },
+    "ski_area_keys": [
+     "openskidata:relation/9cb83fdd2a49011eec76e3d1bbc2af8f582888a9"
+    ],
+    "towers": null
+   },
+   "documented": {
+    "mapped_lifts_operating": 51,
+    "registry_lifts": 34,
+    "registry_resort": "CLUSAZ (LA)"
+   },
+   "fixture": {
+    "bytes": 177471,
+    "complete": {
+     "areas": false,
+     "lifts": false,
+     "pistes": false,
+     "snow_guns": false,
+     "stations": false,
+     "terrain": false,
+     "towers": false
+    },
+    "counts": {
+     "crosswalks": 229,
+     "lift": 51,
+     "nodes": 541,
+     "registry": 46,
+     "relations": 0,
+     "station": 100,
+     "ways": 51
+    },
+    "cut": {
+     "layers": [
+      "lifts"
+     ],
+     "left_out": [
+      "pistes",
+      "snow_guns",
+      "areas",
+      "other",
+      "lifts of other ski areas in the window",
+      "BD TOPO lines"
+     ],
+     "members_only": true,
+     "reason": "fullest cut within the fixture budget of 200000 bytes",
+     "ski_area": "La Clusaz",
+     "ski_area_keys": [
+      "openskidata:relation/9cb83fdd2a49011eec76e3d1bbc2af8f582888a9"
+     ]
+    },
+    "file": "fixtures/la-clusaz.json",
+    "sha256": "a3e02eb4c928899196132ceb64e31c406f7280f9a18a46a3c578ad607ed02f4c"
+   },
+   "notes": [
+    "the ski-area record is wider than the registry resort: its 51 lifts join registry rows of three resorts (La Clusaz, L'Etale, Manigod Croix Fry), as ski/DATA-SOURCES.md already says.",
+    "the page is trimmed to the ski area's lifts, their stations and registry rows to stay under 200 kB: no pistes, no BD TOPO lines, and complete.lifts is false."
+   ],
+   "registry_rows_by_resort": {
+    "CLUSAZ (LA)": 34,
+    "ETALE": 10,
+    "MANIGOD CROIX FRY": 9
+   },
+   "ski_area": "La Clusaz",
+   "slug": "la-clusaz"
+  },
+  {
+   "checks": {
+    "by_type": {
+     "documented": {
+      "chair_lift": 20,
+      "gondola": 2,
+      "magic_carpet": 6,
+      "platter": 3,
+      "t-bar": 1
+     },
+     "equal": true,
+     "found": {
+      "chair_lift": 20,
+      "gondola": 2,
+      "magic_carpet": 6,
+      "platter": 3,
+      "t-bar": 1
+     }
+    },
+    "downhill_runs_with_difficulty": {
+     "documented": [
+      337,
+      337
+     ],
+     "equal": true,
+     "found": [
+      337,
+      337
+     ]
+    },
+    "mapped_lifts_operating": {
+     "documented": 32,
+     "equal": true,
+     "found": 32
+    },
+    "towers": {
+     "documented": 422,
+     "equal": false,
+     "found": null
+    }
+   },
+   "country": "us",
+   "counts": {
+    "by_type": {
+     "chair_lift": 20,
+     "gondola": 2,
+     "magic_carpet": 6,
+     "platter": 3,
+     "t-bar": 1
+    },
+    "downhill_runs": 337,
+    "downhill_runs_with_difficulty": 337,
+    "lifts": 38,
+    "lifts_joined_to_registry": {
+     "inferred": 0,
+     "mapped": 0
+    },
+    "lifts_operating": 32,
+    "lifts_with_towers": null,
+    "registry_resorts_of_joined_lifts": {},
+    "ski_area_keys": [
+     "openskidata:relation/88a22ba23468cf120025366ef40f004c9043546e"
+    ],
+    "towers": null
+   },
+   "documented": {
+    "by_type": {
+     "chair_lift": 20,
+     "gondola": 2,
+     "magic_carpet": 6,
+     "platter": 3,
+     "t-bar": 1
+    },
+    "downhill_runs_with_difficulty": [
+     337,
+     337
+    ],
+    "mapped_lifts_operating": 32,
+    "towers": 422
+   },
+   "fixture": {
+    "bytes": 169273,
+    "complete": {
+     "areas": true,
+     "lifts": true,
+     "pistes": false,
+     "snow_guns": false,
+     "stations": true,
+     "terrain": false,
+     "towers": false
+    },
+    "counts": {
+     "crosswalks": 143,
+     "lift": 38,
+     "nodes": 645,
+     "registry": 0,
+     "relations": 1,
+     "resort_area": 1,
+     "station": 65,
+     "ways": 39
+    },
+    "cut": {
+     "layers": [
+      "lifts",
+      "snow_guns",
+      "areas"
+     ],
+     "left_out": [
+      "pistes",
+      "other"
+     ],
+     "members_only": false,
+     "reason": "fullest cut within the fixture budget of 200000 bytes",
+     "ski_area": "Vail",
+     "ski_area_keys": [
+      "openskidata:relation/88a22ba23468cf120025366ef40f004c9043546e"
+     ]
+    },
+    "file": "fixtures/vail.json",
+    "sha256": "31aebe257fe064b90c0af69758d077ce443780ff25618fc5e258373e7fd58d89"
+   },
+   "notes": [
+    "the ski-area record groups 38 lifts: 32 operating, 5 proposed and 1 abandoned; the page holds all 38 with their status tag.",
+    "towers: documented 422 on 26 lifts; none in this index (no OpenStreetMap extract).",
+    "pistes are left out of the page to stay under 200 kB."
+   ],
+   "ski_area": "Vail",
+   "slug": "vail"
+  },
+  {
+   "checks": {
+    "mapped_lifts_operating": {
+     "documented": 33,
+     "equal": true,
+     "found": 33
+    },
+    "registry_lifts": {
+     "documented": 29,
+     "equal": true,
+     "found": 29
+    }
+   },
+   "country": "fr",
+   "counts": {
+    "by_type": {
+     "cable_car": 1,
+     "chair_lift": 12,
+     "gondola": 11,
+     "magic_carpet": 6,
+     "platter": 3
+    },
+    "downhill_runs": 347,
+    "downhill_runs_with_difficulty": 344,
+    "lifts": 33,
+    "lifts_joined_to_registry": {
+     "inferred": 3,
+     "mapped": 26
+    },
+    "lifts_operating": 33,
+    "lifts_with_towers": null,
+    "registry_resorts_of_joined_lifts": {
+     "ORELLE": 6,
+     "VAL THORENS": 23
+    },
+    "ski_area_keys": [
+     "openskidata:relation/3ab7375c4734163405f0f77a7c5a6afdfd600b73"
+    ],
+    "towers": null
+   },
+   "documented": {
+    "mapped_lifts_operating": 33,
+    "registry_lifts": 29,
+    "registry_resort": "VAL THORENS"
+   },
+   "fixture": {
+    "bytes": 158957,
+    "complete": {
+     "areas": false,
+     "lifts": false,
+     "pistes": false,
+     "snow_guns": false,
+     "stations": false,
+     "terrain": false,
+     "towers": false
+    },
+    "counts": {
+     "crosswalks": 241,
+     "lift": 33,
+     "nodes": 501,
+     "registry": 28,
+     "relations": 0,
+     "station": 100,
+     "ways": 33
+    },
+    "cut": {
+     "layers": [
+      "lifts"
+     ],
+     "left_out": [
+      "pistes",
+      "snow_guns",
+      "areas",
+      "other",
+      "lifts of other ski areas in the window",
+      "BD TOPO lines"
+     ],
+     "members_only": true,
+     "reason": "fullest cut within the fixture budget of 200000 bytes",
+     "ski_area": "Val Thorens - Orelle",
+     "ski_area_keys": [
+      "openskidata:relation/3ab7375c4734163405f0f77a7c5a6afdfd600b73"
+     ]
+    },
+    "file": "fixtures/val-thorens.json",
+    "sha256": "4a9433486f3cc18cd2b8e286da3d39e0a3167345a843e60ba2bab77d1f7c7f7d"
+   },
+   "notes": [
+    "the documented 33 mapped lifts are those of the ski-area record \"Val Thorens - Orelle\"; the record named \"Val Thorens\" alone groups 27. The registry's 29 rows are the resort VAL THORENS; ORELLE is a separate registry resort with 6 rows.",
+    "the page is trimmed to the ski area's lifts, their stations and registry rows to stay under 200 kB: no pistes, no BD TOPO lines, and complete.lifts is false."
+   ],
+   "registry_rows_by_resort": {
+    "ORELLE": 6,
+    "VAL THORENS": 29
+   },
+   "ski_area": "Val Thorens - Orelle",
+   "slug": "val-thorens"
+  },
+  {
+   "checks": {
+    "mapped_lifts_operating": {
+     "documented": 25,
+     "equal": true,
+     "found": 25
+    },
+    "registry_lifts": {
+     "documented": 31,
+     "equal": true,
+     "found": 31
+    }
+   },
+   "country": "fr",
+   "counts": {
+    "by_type": {
+     "chair_lift": 9,
+     "drag_lift": 3,
+     "gondola": 1,
+     "magic_carpet": 5,
+     "platter": 7
+    },
+    "downhill_runs": 98,
+    "downhill_runs_with_difficulty": 98,
+    "lifts": 25,
+    "lifts_joined_to_registry": {
+     "inferred": 1,
+     "mapped": 19
+    },
+    "lifts_operating": 25,
+    "lifts_with_towers": null,
+    "registry_resorts_of_joined_lifts": {
+     "FONT ROMEU - P2000": 20
+    },
+    "ski_area_keys": [
+     "openskidata:relation/4a30e21219abb7c297eea39860578ad22572d0eb"
+    ],
+    "towers": null
+   },
+   "documented": {
+    "mapped_lifts_operating": 25,
+    "registry_lifts": 31,
+    "registry_resort": "FONT ROMEU - P2000"
+   },
+   "notes": [
+    "checked because ski/DATA-SOURCES.md section 5 lists it; not one of the six pilots of ski/PLAN.md, so no page is committed."
+   ],
+   "registry_rows_by_resort": {
+    "FONT ROMEU - P2000": 31
+   },
+   "ski_area": "Font-Romeu Pyrénées 2000, Font-Romeu",
+   "slug": "font-romeu"
+  }
+ ],
+ "schema": "swside.ski-report/1"
+}

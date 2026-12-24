@@ -98,6 +98,8 @@ def write_fixtures() -> list[dict]:
     out = []
     indexes: dict[str, ski_index.Index] = {}
     for pilot in load_manifest():
+        if pilot.get("fixture") is False:
+            continue
         cc = pilot["country"]
         if cc not in indexes:
             indexes[cc] = ski_index.Index(common.work_dir() / "index" / cc)

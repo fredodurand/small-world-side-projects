@@ -7,11 +7,12 @@ never offered to a later one.
    `identifiants_sources = STRMTG:<number>` on a BD TOPO line                     -> basis `mapped`
 2. `bdtopo-geometry+class+length`: the row has a BD TOPO line (pass 1); a map lift of a compatible class,
    with the registry length, ends where that line ends                            -> basis `inferred`
-3. `resort+class+length`: a map lift in a ski area that speaks for the row's resort, of a compatible class
-   and with the registry length                                                   -> basis `inferred`
+3. `resort+class+length+name`: a map lift in a ski area that speaks for the row's resort, of a compatible
+   class, with the registry length and the row's name                             -> basis `inferred`
 
 Passes 2 and 3 accept a pair only when it is unique both ways (one candidate lift for the row, one candidate
-row for the lift), or when the lift's name singles it out. Nothing is ever joined by position alone.
+row for the lift). Nothing is ever joined by position alone. `holdout` measures how often each rule is
+right by hiding registry numbers that are mapped.
 """
 from __future__ import annotations
 
@@ -38,6 +39,12 @@ ENDPOINT_TOLERANCE_M = 60.0
 # to that resort. Keeps a linked domain (several resorts under one lift pass) from offering one resort's
 # lifts to another resort's rows.
 MIN_RESORT_SHARE = 0.5
+
+# Whether pass 3 may join a row to the single lift left by resort, class and length when the names do not
+# agree. Off: on the hold-out of 24 December 2026 this rule alone was right 48 times and wrong 23 times
+# (68 %), against 173 and 9 (95 %) with the name and 1,890 and 50 (97 %) for the BD TOPO geometry pass.
+# Such rows are counted as `rows_single_candidate_by_resort_unconfirmed` instead of joined.
+ACCEPT_RESORT_WITHOUT_NAME = False
 
 # Lifts in these states are not offered to the inferred passes: the registry is a stock of existing lifts.
 EXCLUDED_STATUS = ("abandoned", "proposed", "planned", "construction")
@@ -153,7 +160,8 @@ def _mutual(candidates: dict) -> list[tuple]:
 
 def build(lifts: list[dict], rows: list[dict], bd_lines: list[dict], areas_of: dict | None = None,
           *, length_tolerance: float = LENGTH_TOLERANCE, endpoint_tolerance_m: float = ENDPOINT_TOLERANCE_M,
-          min_resort_share: float = MIN_RESORT_SHARE) -> tuple[list[dict], dict]:
+          min_resort_share: float = MIN_RESORT_SHARE,
+          accept_resort_without_name: bool = ACCEPT_RESORT_WITHOUT_NAME) -> tuple[list[dict], dict]:
     """All crosswalks to the registry, and the numbers the completeness report needs.
 
     `lifts`: map lift ways (any map namespace). `areas_of`: lift key `(ns, id)` -> ski-area ids, for pass 3.
@@ -164,7 +172,8 @@ def build(lifts: list[dict], rows: list[dict], bd_lines: list[dict], areas_of: d
     stats = {"rows": len(rows), "lifts": len(lifts),
              "parameters": {"length_tolerance": f"{length_tolerance:.2f}",
                             "endpoint_tolerance_m": f"{endpoint_tolerance_m:.1f}",
-                            "min_resort_share": f"{min_resort_share:.2f}"}}
+                            "min_resort_share": f"{min_resort_share:.2f}",
+                            "accept_resort_without_name": "yes" if accept_resort_without_name else "no"}}
 
     # ---- pass 1: registry number on the map lift ------------------------------------------------------------
     row_rule: dict[str, str] = {}          # row id -> rule of its first (strongest) join to a map lift
@@ -298,14 +307,16 @@ def build(lifts: list[dict], rows: list[dict], bd_lines: list[dict], areas_of: d
     rest = {rid: [c for c in cands if c[0] not in claimed] for rid, cands in candidates.items()
             if rid not in row_rule}
     rest = {rid: c for rid, c in rest.items() if c}
-    accepted_plain = _mutual(rest)
+    single = _mutual(rest)
+    accepted_plain = single if accept_resort_without_name else []
     for rid, way, ev in accepted_plain:
         out.append(_xw(way, rid, "inferred", "resort+class+length", ev))
         row_rule[rid] = "resort+class+length"
         claimed.add((way["ns"], way["id"]))
     stats["rows_joined_by_resort_and_name"] = len(accepted_name)
     stats["rows_joined_by_resort"] = len(accepted_plain)
-    stats["rows_ambiguous_by_resort"] = len(rest) - len(accepted_plain)
+    stats["rows_single_candidate_by_resort_unconfirmed"] = len(single) - len(accepted_plain)
+    stats["rows_ambiguous_by_resort"] = len(rest) - len(single)
 
     # ---- the join rate, by registry category ----------------------------------------------------------------
     by_category: dict[str, dict] = {}
@@ -333,3 +344,45 @@ def sort_key(xw: dict):
     def side(t):
         return (t[0], t[1], 0 if isinstance(t[2], int) else 1, t[2] if isinstance(t[2], int) else 0, str(t[2]))
     return (side(xw["a"]), side(xw["b"]), xw["rule"])
+
+
+def holdout(lifts: list[dict], rows: list[dict], bd_lines: list[dict], areas_of: dict | None = None,
+            folds: int = 5, **parameters) -> dict:
+    """How often are the inferred passes right? Measured where the truth is mapped.
+
+    The rows joined by number are split into `folds` groups by their rank in registry-number order. For
+    each group in turn the registry number is hidden on the map lifts of those rows, the passes run, and
+    every inferred join made for a hidden row is compared with the hidden truth. Each row is hidden once.
+    """
+    truth: dict[str, set] = {}
+    for way in lifts:
+        for ref in split_refs(way["tags"].get("ref:FR:CAIRN")):
+            truth.setdefault(ref, set()).add((way["ns"], way["id"]))
+    known = sorted(r["id"] for r in rows if r["id"] in truth)
+    score = {"rows_hidden": len(known), "folds": folds, "by_rule": {}}
+    for fold in range(folds):
+        hidden = {rid for i, rid in enumerate(known) if i % folds == fold}
+        hidden_lifts = set().union(*(truth[r] for r in hidden)) if hidden else set()
+        masked = []
+        for way in lifts:
+            if (way["ns"], way["id"]) in hidden_lifts:
+                way = dict(way, tags={k: v for k, v in way["tags"].items() if k != "ref:FR:CAIRN"})
+            masked.append(way)
+        xws, _stats = build(masked, rows, bd_lines, areas_of, **parameters)
+        for xw in xws:
+            if xw["basis"] != "inferred" or xw["b"][0] != cairn.NS:
+                continue
+            rid, lift = xw["b"][2], (xw["a"][0], xw["a"][2])
+            rule = score["by_rule"].setdefault(xw["rule"], {"right": 0, "wrong": 0, "unknowable": 0})
+            if rid in hidden:
+                rule["right" if lift in truth[rid] else "wrong"] += 1
+            elif lift in hidden_lifts:
+                rule["wrong"] += 1  # a hidden lift given to a row that is not its own
+            else:
+                rule["unknowable"] += 1  # neither side has a mapped truth: the real inferred joins
+    total_right = sum(r["right"] for r in score["by_rule"].values())
+    total_wrong = sum(r["wrong"] for r in score["by_rule"].values())
+    score["joined"] = total_right + total_wrong
+    score["right"] = total_right
+    score["wrong"] = total_wrong
+    return score
