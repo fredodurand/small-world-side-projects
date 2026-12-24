@@ -1,0 +1,87 @@
+{
+ "files": [
+  {
+   "bytes": 1047852,
+   "date": "2026-12-24",
+   "key": "bdtopo/transport_par_cable/000000",
+   "sha256": "8054d1a8c8a0f9516ce090e8ac571fd70dd064b56c015867809aecc59f91a89c",
+   "status": "ok",
+   "url": "https://data.geopf.fr/wfs/ows?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetFeature&TYPENAMES=BDTOPO_V3%3Atransport_par_cable&OUTPUTFORMAT=application%2Fjson&SRSNAME=EPSG%3A4326&SORTBY=cleabs&COUNT=1000&STARTINDEX=0"
+  },
+  {
+   "bytes": 1072766,
+   "date": "2026-12-24",
+   "key": "bdtopo/transport_par_cable/001000",
+   "sha256": "df4480d2ed4b894a56954aaa03c7f242154c62eec48a3cf9b650bed2131d7e94",
+   "status": "ok",
+   "url": "https://data.geopf.fr/wfs/ows?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetFeature&TYPENAMES=BDTOPO_V3%3Atransport_par_cable&OUTPUTFORMAT=application%2Fjson&SRSNAME=EPSG%3A4326&SORTBY=cleabs&COUNT=1000&STARTINDEX=1000"
+  },
+  {
+   "bytes": 941781,
+   "date": "2026-12-24",
+   "key": "bdtopo/transport_par_cable/002000",
+   "sha256": "cb5ca50dd50e63e4aa443435c7b8c00d975fe305727695a596c72453ace8e321",
+   "status": "ok",
+   "url": "https://data.geopf.fr/wfs/ows?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetFeature&TYPENAMES=BDTOPO_V3%3Atransport_par_cable&OUTPUTFORMAT=application%2Fjson&SRSNAME=EPSG%3A4326&SORTBY=cleabs&COUNT=1000&STARTINDEX=2000"
+  },
+  {
+   "bytes": 54275,
+   "date": "2026-12-24",
+   "key": "bdtopo/transport_par_cable/003000",
+   "sha256": "f48c92a364f2702495a83a19b0a04b631748ca5519d22e9c2daa3b1c69e27f6c",
+   "status": "ok",
+   "url": "https://data.geopf.fr/wfs/ows?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetFeature&TYPENAMES=BDTOPO_V3%3Atransport_par_cable&OUTPUTFORMAT=application%2Fjson&SRSNAME=EPSG%3A4326&SORTBY=cleabs&COUNT=1000&STARTINDEX=3000"
+  },
+  {
+   "bytes": 75791,
+   "date": "2026-12-24",
+   "key": "cairn/page.html",
+   "note": "page that links the registry spreadsheet",
+   "sha256": "91673b273c59d2eb60a93a3cecf20a00c756dfaa1c3042cde0f66d805cd290a4",
+   "status": "ok",
+   "url": "https://www.strmtg.developpement-durable.gouv.fr/base-de-donnees-cairn-a398.html"
+  },
+  {
+   "bytes": 471390,
+   "date": "2026-12-24",
+   "key": "cairn/registry",
+   "note": "file name on the page: site_extract_cairn_appareils-2026-08-01.xlsx",
+   "sha256": "5efeafa99610a049f9cd5810a3a20324bc22ece27636f512ce0c9edeb78afd2d",
+   "status": "ok",
+   "url": "https://www.strmtg.developpement-durable.gouv.fr/IMG/xlsx/site_extract_cairn_appareils-2026-08-01.xlsx"
+  },
+  {
+   "bytes": 128343388,
+   "date": "2026-12-24",
+   "key": "openskidata/lifts.geojson",
+   "sha256": "87645af50bb702b1fce32534cde567510ef1fa26cfef413b99c3989402572fa4",
+   "status": "ok",
+   "url": "https://tiles.openskimap.org/geojson/lifts.geojson"
+  },
+  {
+   "bytes": 872714681,
+   "date": "2026-12-24",
+   "key": "openskidata/runs.geojson",
+   "sha256": "d9645b9a20480c854b1300e37d308bd73f1b06a124c37355670e531561f62b8c",
+   "status": "ok",
+   "url": "https://tiles.openskimap.org/geojson/runs.geojson"
+  },
+  {
+   "bytes": 21406538,
+   "date": "2026-12-24",
+   "key": "openskidata/ski_areas.geojson",
+   "sha256": "980949bf616eafa4205c38da23f5c45b01a9ec1f82d5249808f80681c36e604d",
+   "status": "ok",
+   "url": "https://tiles.openskimap.org/geojson/ski_areas.geojson"
+  },
+  {
+   "bytes": 118007545,
+   "date": "2026-12-24",
+   "key": "openskidata/spots.geojson",
+   "sha256": "0a7ac53b35db79e1514e3b96eac8fa8eeef6e3399002b93dce9fb595a34ea131",
+   "status": "ok",
+   "url": "https://tiles.openskimap.org/geojson/spots.geojson"
+  }
+ ],
+ "schema": "swside.sources/1"
+}
