@@ -50,6 +50,14 @@ COLUMNS = {
 # Units are not written in the file. Speeds read as m/s, capacities as people per hour and lengths as metres
 # from their ranges; `power_moment` is kept as found, its unit unknown.
 
+# Fields read from the file and not written to any record, with the reason. The header must still be there.
+NOT_KEPT = {
+    # The operator of a small lift is sometimes a private person, written by name (three such values seen in
+    # the 2026-08 file among 484). The repository and the pages are public and no lane uses the operator, so
+    # the field is left out as a whole rather than sorted into people and companies by a guess.
+    "operator": "can name a private person; not needed by any lane",
+}
+
 # Category code -> (lift class of ski/DESIGN.md section 3 or None, basis of that class, note).
 # `mapped`: the code states the class. `inferred`: the code is wider than one class and a default is taken;
 # a map tag on the joined lift then outranks it. None: not one of the lift classes.
@@ -132,7 +140,8 @@ def records_from_rows(rows) -> list[dict]:
     for row in rows:
         if row is None or all(c is None or cell_text(c) == "" for c in row):
             continue
-        fields = {name: cell_text(row[i]) for name, i in col.items() if cell_text(row[i]) != ""}
+        fields = {name: cell_text(row[i]) for name, i in col.items()
+                  if name not in NOT_KEPT and cell_text(row[i]) != ""}
         number = normalise_number(row[col["number"]])
         if not number:
             raise RegistryFormatError("row without a registry number")

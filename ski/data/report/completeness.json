@@ -2268,7 +2268,7 @@
     "registry_resort": "COL DE PORTE"
    },
    "fixture": {
-    "bytes": 182553,
+    "bytes": 182448,
     "complete": {
      "areas": true,
      "lifts": true,
@@ -2307,7 +2307,7 @@
      ]
     },
     "file": "fixtures/col-de-porte.json",
-    "sha256": "f2cff576b61f2a3819a71cf88ee3529aa83211bff163dceb6f79199926783bfd"
+    "sha256": "fbf561c7afad502ad686608a8d3b0925bf8e4d41fa5e05308572aba0e8057c1e"
    },
    "notes": [
     "two ski-area records carry this name (1 lift and 5 lifts); the page covers both, which gives the documented 6.",
@@ -2473,7 +2473,7 @@
     "registry_resort": "CLUSAZ (LA)"
    },
    "fixture": {
-    "bytes": 177471,
+    "bytes": 176005,
     "complete": {
      "areas": false,
      "lifts": false,
@@ -2512,7 +2512,7 @@
      ]
     },
     "file": "fixtures/la-clusaz.json",
-    "sha256": "a3e02eb4c928899196132ceb64e31c406f7280f9a18a46a3c578ad607ed02f4c"
+    "sha256": "87b589b22df2bbda2f5d7c8291803a883fe583963a4a5ddf2a6395dc5e756f17"
    },
    "notes": [
     "the ski-area record is wider than the registry resort: its 51 lifts join registry rows of three resorts (La Clusaz, L'Etale, Manigod Croix Fry), as ski/DATA-SOURCES.md already says.",
@@ -2701,7 +2701,7 @@
     "registry_resort": "VAL THORENS"
    },
    "fixture": {
-    "bytes": 158957,
+    "bytes": 158430,
     "complete": {
      "areas": false,
      "lifts": false,
@@ -2740,7 +2740,7 @@
      ]
     },
     "file": "fixtures/val-thorens.json",
-    "sha256": "4a9433486f3cc18cd2b8e286da3d39e0a3167345a843e60ba2bab77d1f7c7f7d"
+    "sha256": "bb2fd240fb7eab66a8e4ea127e31c265457cf610d68440e48bf27031dd0564fe"
    },
    "notes": [
     "the documented 33 mapped lifts are those of the ski-area record \"Val Thorens - Orelle\"; the record named \"Val Thorens\" alone groups 27. The registry's 29 rows are the resort VAL THORENS; ORELLE is a separate registry resort with 6 rows.",

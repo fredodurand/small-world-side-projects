@@ -108,6 +108,14 @@ def test_registry_rows_become_cairn_records():
     assert rows[3]["fields"]["speed_up_m_s"] == "5"  # an integer cell stays an integer
 
 
+def test_registry_operator_is_not_written():
+    # the operator of a small lift can be a private person; the field is read and left out
+    assert "operator" in cairn.NOT_KEPT
+    for rec in cairn.records_from_rows(handmade.REGISTRY_ROWS):
+        assert "operator" not in rec["fields"]
+        assert "EXPLOITANT D'ESSAI" not in rec["fields"].values()
+
+
 def test_registry_number_normalisation():
     assert cairn.normalise_number(40025) == "040025"
     assert cairn.normalise_number("2b0005") == "2B0005"

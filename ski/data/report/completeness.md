@@ -198,11 +198,11 @@ Counts are of the lifts and runs the ski-area record groups, compared with `ski/
 | Pilot | Ski area record | Operating lifts | By map type | Joined to registry | Towers mapped | Downhill runs with difficulty | Fixture |
 |---|---|---|---|---|---|---|---|
 | bousquet | Bousquet Mountain | 4 | chair_lift 2, magic_carpet 2 | – | – | 19 of 19 | 37028 B, window: lifts+pistes+snow_guns+areas+other |
-| col-de-porte | Col de Porte | 6 | chair_lift 1, drag_lift 2, j-bar 2, magic_carpet 1 | 3 + 0 inf. | – | 3 of 3 | 182553 B, window: lifts+pistes+snow_guns+areas+other |
+| col-de-porte | Col de Porte | 6 | chair_lift 1, drag_lift 2, j-bar 2, magic_carpet 1 | 3 + 0 inf. | – | 3 of 3 | 182448 B, window: lifts+pistes+snow_guns+areas+other |
 | killington | Killington Resort | 22 | chair_lift 14, gondola 4, magic_carpet 3, platter 1 | – | – | 196 of 196 | 111762 B, window: lifts+snow_guns+areas |
-| la-clusaz | La Clusaz | 51 | cable_car 1, chair_lift 14, drag_lift 2, gondola 4, j-bar 1, magic_carpet 3, mixed_lift 2, platter 24 | 46 + 0 inf. | – | 147 of 148 | 177471 B, ski area's lifts only |
+| la-clusaz | La Clusaz | 51 | cable_car 1, chair_lift 14, drag_lift 2, gondola 4, j-bar 1, magic_carpet 3, mixed_lift 2, platter 24 | 46 + 0 inf. | – | 147 of 148 | 176005 B, ski area's lifts only |
 | vail | Vail | 32 | chair_lift 20, gondola 2, magic_carpet 6, platter 3, t-bar 1 | – | – | 337 of 337 | 169273 B, window: lifts+snow_guns+areas |
-| val-thorens | Val Thorens - Orelle | 33 | cable_car 1, chair_lift 12, gondola 11, magic_carpet 6, platter 3 | 26 + 3 inf. | – | 344 of 347 | 158957 B, ski area's lifts only |
+| val-thorens | Val Thorens - Orelle | 33 | cable_car 1, chair_lift 12, gondola 11, magic_carpet 6, platter 3 | 26 + 3 inf. | – | 344 of 347 | 158430 B, ski area's lifts only |
 | font-romeu | Font-Romeu Pyrénées 2000, Font-Romeu | 25 | chair_lift 9, drag_lift 3, gondola 1, magic_carpet 5, platter 7 | 19 + 1 inf. | – | 98 of 98 | – |
 
 | Pilot | Check | Documented | Found | Result |

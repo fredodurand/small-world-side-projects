@@ -1,7 +1,7 @@
 # Licence of the fixtures in this folder
 
 The pilot pages (`bousquet.json`, `col-de-porte.json`, `killington.json`, `la-clusaz.json`, `vail.json`,
-`val-thorens.json`) and the hand-made files under `handmade/` are data, not code.
+`val-thorens.json`) are data, not code.
 
 **They are derived from OpenStreetMap and are made available under the Open Database License (ODbL) 1.0**,
 https://opendatacommons.org/licenses/odbl/1-0/. If you share them or a database derived from them, keep them
@@ -18,8 +18,10 @@ Every record carries its namespace, so the ODbL-derived records can always be to
 ones. Crosswalk records that link an `openskidata` or `osm` record are part of the derived database and are
 ODbL too.
 
-The files under `handmade/` describe no real place: they were written by hand for the tests, in the formats of
-the sources above.
+The inputs the tests run on are not here and are not derived from any source: `../tests/handmade.py` writes
+them, in the formats of the sources above, for a place that does not exist.
+
+The registry's operator column is not carried into any record: it can name a private person.
 
 These six pages are the only source-derived data in the repository. Downloads, indexes and every other page
 stay out of git (`/CLAUDE.md`, rule 6; `/ATTRIBUTION.md`).

@@ -41,6 +41,7 @@ def test_pilot_page(pilot):
         assert page["registry"] and all(r["ns"] == "cairn" for r in page["registry"])
     else:
         assert page["registry"] == []
+    assert all("operator" not in r["fields"] for r in page["registry"])  # can name a private person
     assert page["source"]["cut"]["ski_area"] == pilot["ski_area"]
     # what the page lacks is declared, never silent
     assert page["complete"]["towers"] is False and page["complete"]["terrain"] is False
